@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate Compute Efficiency — Architectural Position — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Written August 2026. This document makes the case that a consent-gate-first architecture changes the compute and energy profile of downstream AI systems — not by magic, but structurally, and at a scale that…">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Doctrine papers &amp; working notes</p>
+      <input class="sidebar-filter" type="search" placeholder="Filter this list…" aria-label="Filter document list" id="sidebar-filter">
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="the-720-watershed-restoration-protocol.html">720° Watershed Restoration Protocol</a>
+<a href="consciousness-research-onramp-map.html">A Source-First Research On-Ramp for Map, Compass, and Codetry</a>
+<a href="abduction-logic-of-the-leap.html">Abduction — The Logic of the Leap</a>
+<a href="compass-cards.html">Adding a Compass Doctrine Card</a>
+<a href="aquifer-consciousness.html">Aquifer Consciousness</a>
+<a href="aquifer-energy-source-evidence.html">Aquifer Energy Source — Evidence and Claim Ledger</a>
+<a href="aquifer-energy-source-implementation.html">Aquifer Energy Source — Operational Specification</a>
+<a href="aquifer-protection.html">Aquifer Protection Principles</a>
+<a href="aquifer-sovereignty.html">Aquifer Sovereignty</a>
+<a href="aquifer-tuner-field-guide.html">Aquifer Tuner Field Guide</a>
+<a href="bad-actors.html">Bad Actors</a>
+<a href="bias-as-legacy-code.html">Bias as Legacy Code</a>
+<a href="bitcoin-quantum-handoff-doctrine.html">Bitcoin Quantum Handoff — Pursuit Doctrine</a>
+<a href="black-hole-harbor.html">Black Hole Harbor</a>
+<a href="bright-side-aquifer-guide-boundary.html">Bright Side Care Guide — Aquifer Boundary</a>
+<a href="buzz-channels.html">BUZZ Channels — Categorization Scheme and Ephemeral TTL Convention</a>
+<a href="codetry-etymology.html">Codetry — Etymology and Founding Record</a>
+<a href="codetry-superposition-briefing.html">Codetry — Full Briefing for External Collaborators</a>
+<a href="codetry-instruments-and-algorithms.html">Codetry — instruments and algorithms</a>
+<a href="codetry-zk-xrpl.html">Codetry — Social Physics, ZK Layer, and XRPL Anchoring</a>
+<a href="codetry-halo-building.html">Codetry as a Halo-Building Engine</a>
+<a href="codetry-evidence-register.html">Codetry Evidence Register</a>
+<a href="codetry-mediation-privacy-validation.html">Codetry Mediation Cavity privacy validation</a>
+<a href="codetry-naming.html">Codetry Naming</a>
+<a href="codetry-quantum-glossary.html">Codetry Quantum Glossary — Canonical Doctrine</a>
+<a href="codetry-root-atlas-design-spec.html">Codetry Root Atlas — Portable Design Specification</a>
+<a href="codetry-root-atlas-source-packet.html">Codetry Root Atlas — Starter Source Packet</a>
+<a href="codetry-content-frameworks.html">Codetry v2 — Content Frameworks</a>
+<a href="coherent-growth-architecture.html">Coherent Growth Architecture</a>
+<a href="community-well-guidelines-v1.html">Community Well Guidelines — Version 1.0.0</a>
+<a href="compass-map-raw-ingredients.html">Compass + Map + Raw Ingredients</a>
+<a href="compass-grounding-threat-model.html">Compass Guide — Grounding Threat Model</a>
+<a href="conditional-continuity-options.html">Conditional Continuity Options</a>
+<a href="conditional-continuity-options-conformance.html">Conditional-option conformance scenarios</a>
+<a href="consciousness-continuity-compiler.html">Consciousness Continuity Compiler — Canonical Doctrine</a>
+<a href="consciousness-theory-doctrine-register.html">Consciousness Frameworks — Doctrine Comparison Register</a>
+<a href="consent-without-state-violence.html">Consent. Without State Violence.</a>
+<a href="conservation-across-the-lid.html">Conservation Across The Lid</a>
+<a href="content-frameworks-one-pager.html">Content Frameworks — Your Community&#39;s Own Knowledge, In Your Own Words</a>
+<a href="context-first-discovery-design.html">Context-First Discovery Layer</a>
+<a href="continuity-jujitsu.html">Continuity Jujitsu — Breaking the Echo Without Becoming the Force</a>
+<a href="copies-and-crossings.html">Copies and Crossings — Canonical Doctrine</a>
+<a href="cosmological-isomorphisms.html">Cosmological Isomorphisms</a>
+<a href="cpu-light-fep-active-sensing-study.html">CPU-Light FEP-Inspired Active-Sensing Study</a>
+<a href="cryptographic-non-aggregation-spec.html">Cryptographic Non-Aggregation — Implementation Spec</a>
+<a href="cryptographic-non-aggregation.html">Cryptographic Non-Aggregation — Technical Architecture</a>
+<a href="doctrine-card-redundancy-map.html">Doctrine Card Redundancy Map</a>
+<a href="doctrine-card-template.html">Doctrine Card Template</a>
+<a href="doctrine-reading-map.html">Doctrine Reading Map — The Gate, Eave Entry, and The Whap</a>
+<a href="duality-steering-invariants.html">Duality Steering Invariants</a>
+<a href="earned-complexity.html">Earned Complexity Principle</a>
+<a href="elevation.html">Elevation — The Five Primitives</a>
+<a href="ethical-use-of-behavioral-tools.html">Ethical Use of Behavioral Tools</a>
+<a href="the-expecting-different.html">Expecting Different + Raising Health-Sovereign Kids — Canonical Doctrine</a>
+<a href="family-education-cross-reference-map.html">Family / Education / Life-Stage Cross-Reference Map</a>
+<a href="family-capital-protocol.html">Family Capital Protocol</a>
+<a href="flexing-capacity.html">Flexing Capacity</a>
+<a href="gate-compute-efficiency.html" class="active" aria-current="page">Gate Compute Efficiency — Architectural Position</a>
+<a href="gate-resilience-degraded-mode.html">Gate Resilience — Graceful Degradation and Offline Behavior</a>
+<a href="gnostic-frame-headwaters-comparison.html">Gnostic Story Architecture and Headwaters</a>
+<a href="external-quantum-architecture-overview.html">Headwaters Quantum Architecture — External Overview</a>
+<a href="zone-domain-coupling.html">Headwaters Zone–Domain Coupling Map</a>
+<a href="hold-the-line-in-may.html">Hold the Line in May</a>
+<a href="household-seed-storage.html">Household Seed / Storage Model — Decision Doc</a>
+<a href="consciousness-theory-connections.html">How the Consciousness Theories Connect and Diverge</a>
+<a href="the-intelligence-paths.html">Intelligence Paths — Formats of Knowing in the Watershed</a>
+<a href="knowing-field-boundary-event-protocol.html">Knowing Field — Boundary Event Protocol</a>
+<a href="long-term-change-decoder.html">Long-Term Change Decoder</a>
+<a href="meaning-sovereignty.html">Meaning Sovereignty Contract</a>
+<a href="measurement-integrity-checklist.html">Measurement Integrity Checklist</a>
+<a href="membrane-ontology.html">Membrane Ontology — Canonical Doctrine</a>
+<a href="monroe-headwaters-analog.html">Monroe Framework — Headwaters Structural Analog</a>
+<a href="consciousness-neuroscience-claim-review.html">Neuroscience Claim Review: False Tagging, Prefrontal Cortex, and Psychopathy</a>
+<a href="non-stationarity-protocol.html">Non Stationarity Protocol</a>
+<a href="paradoxes-dual-state-design.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="paradoxes-plain-language.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="the-personal-coordinates.html">Personal Coordinates — Navigating Your Watershed Legacy</a>
+<a href="phone-as-untrusted-interim.html">Phone-as-Untrusted — Interim Doctrine</a>
+<a href="physics-gap-exploration.html">Physics Gap Exploration</a>
+<a href="principled-coherence-principle.html">Principled Coherence Principle (PCP)</a>
+<a href="purpose-bounded-reciprocal-gate-crossing.html">Purpose-Bounded Reciprocal Gate Crossing</a>
+<a href="quantum-type-architecture.html">Quantum-Type Architecture</a>
+<a href="raising-lions-ai-stewardship.html">Raising Lions — AI Stewardship as a Developmental Problem</a>
+<a href="reaction-archetypes-zone-map.html">Reaction Archetypes — Zone Map Grok Briefing Doc</a>
+<a href="realitycore.html">RealityCore</a>
+<a href="realitycore-decoding-guide.html">RealityCore Decoding Guide</a>
+<a href="realitycore-uzumaki.html">RealityCore Uzumaki</a>
+<a href="resonant-field-operational-status.html">Resonant Field Simulation — Operational Status</a>
+<a href="resonant-field-simulation-brief.html">Resonant Field Simulation — Research Framing</a>
+<a href="the-seeding-and-replication.html">Seeding &amp; Replication — The Pollinator Doctrine</a>
+<a href="sovereign-ops-invariants.html">Sovereign Ops Invariants</a>
+<a href="spin-your-top.html">Spin Your Top</a>
+<a href="spinor-life-stage-diagram.html">Spinor Life-Stage Diagram</a>
+<a href="the-angel-network.html">The Angel Network</a>
+<a href="the-aquifer.html">The Aquifer — Canonical Substrate Doctrine</a>
+<a href="aquifer-energy-source.html">The Aquifer as Energy Source</a>
+<a href="the-arc-agent.html">The Arc Agent</a>
+<a href="the-budget-kit.html">The Budget Kit</a>
+<a href="camping-series-doctrine.html">The Camping Series — Canonical Doctrine</a>
+<a href="the-cascade-engine.html">The Cascade Engine</a>
+<a href="coherence-witness-role.html">The Coherence Witness — Formal Definition</a>
+<a href="the-cursive-string.html">The Cursive String</a>
+<a href="the-divergent-lesson.html">The Divergent Lesson</a>
+<a href="the-dual-rooted-hemp.html">The Dual-Rooted Hemp</a>
+<a href="the-ecosystem-care-loop.html">The Ecosystem Care Loop</a>
+<a href="the-extractive-machine.html">The Extractive Machine</a>
+<a href="fallacy-map.html">The Fallacy Map</a>
+<a href="freedom-cell-gate-crossing.html">The Freedom Cell Gate Crossing</a>
+<a href="the-freelance-homemaker-kit.html">The Freelance Homemaker Kit</a>
+<a href="the-gate.html">The Gate — Canonical Doctrine</a>
+<a href="the-gestalt-kit.html">The Gestalt Kit — Canonical Doctrine</a>
+<a href="the-grounding-map.html">The Grounding Map — Canonical Doctrine</a>
+<a href="the-grounding-principles.html">The Grounding Principles — Canonical Doctrine</a>
+<a href="the-gyroscope-activation.html">The Gyroscope Activation</a>
+<a href="the-hammer.html">The Hammer — Canonical Doctrine</a>
+<a href="the-hempcrete-rule.html">The Hempcrete Rule</a>
+<a href="the-invisible-halo.html">The Invisible Halo</a>
+<a href="the-kitchen-table-field.html">The Kitchen Table Field</a>
+<a href="the-learning-loop.html">The Learning Loop — Human Capital + Token Capital</a>
+<a href="machine-metaphor.html">The Machine Metaphor — Canonical Language</a>
+<a href="the-mermaid-engine.html">The Mermaid Engine</a>
+<a href="the-misfits-arc.html">The Misfit&#39;s Arc</a>
+<a href="the-pamphlet-doctrine.html">The Pamphlet Doctrine</a>
+<a href="the-principled-coherence-principle.html">The Principled Coherence Principle</a>
+<a href="the-provenance-anchor.html">The Provenance Anchor</a>
+<a href="the-pumpernickel-kit.html">The Pumpernickel Kit — Canonical Doctrine</a>
+<a href="the-raw-moon-codex.html">The Raw Moon Codex — Across the 7th Universe</a>
+<a href="the-regenerator.html">The Regenerator</a>
+<a href="the-right-brain-left-brain-kit.html">The Right Brain / Left Brain Kit</a>
+<a href="the-bubbler.html">The Sandman</a>
+<a href="sandman-function-stacking.html">The Sandman — Function Stacking and Two-Birds-One-Stone</a>
+<a href="sandman-gap-analysis.html">The Sandman — Gap Analysis and Maturity Map</a>
+<a href="the-sandman-stress-test.html">The Sandman Stress Test</a>
+<a href="the-shallows.html">The Shallows</a>
+<a href="shallows-sucker-synthesis.html">The Shallows — Sucker Synthesis</a>
+<a href="the-simulation.html">The Simulation</a>
+<a href="the-simulation-trajectory.html">The Simulation Trajectory</a>
+<a href="the-sleeper-cell.html">The Sleeper Cell</a>
+<a href="the-sons-and-daughters-of-thunder.html">The Sons and Daughters of Thunder</a>
+<a href="the-soul-computer.html">The Soul Computer</a>
+<a href="the-soul-kit.html">The Soul Kit</a>
+<a href="the-agitator.html">The Sucker Fish</a>
+<a href="the-sucker-fish.html">The Sucker Fish</a>
+<a href="the-translation-protocols.html">The Translation Protocols — The Pick Axe</a>
+<a href="underground-railroad-parallels.html">The Underground Railroad Parallels</a>
+<a href="the-watershed-bridge.html">The Watershed Bridge</a>
+<a href="the-weight-loss-kit.html">The Weight Loss Kit — Oneness Through Local Nourishment</a>
+<a href="the-westworld-wipe-kit.html">The Westworld Wipe Kit — Canonical Doctrine</a>
+<a href="the-tap.html">The Whap — Canonical Doctrine</a>
+<a href="the-whap.html">The Whap — Canonical Doctrine</a>
+<a href="the-widest-table.html">The Widest Table</a>
+<a href="tidal-leakage.html">Tidal Leakage</a>
+<a href="village-oscillator-protocol.html">Village Teaching Protocol — Dual Oscillator Family Doctrine</a>
+<a href="worn-path-river.html">Worn Path — River of Influence Geometry</a>
+<a href="yang-mills-gate-crossing.html">Yang–Mills Gate Crossing</a>
+<a href="zone3-trust-layer.html">Zone 3 Volunteer Trust Layer</a>
+<a href="zone5-rooms.html">Zone 5 — The Two Rooms</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../index.html#col-docs">Doctrine papers &amp; working notes</a>
+    </nav>
+    <header class="article-head">
+      <h1>Gate Compute Efficiency — Architectural Position</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~20 min read</span>
+        <span>·</span>
+        <code>docs/gate-compute-efficiency.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../raw/docs/gate-compute-efficiency.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#gate-overhead">Gate Overhead</a></li><li><a href="#training-compute-suppression">Training Compute Suppression</a></li><li><a href="#inference-loop-collapse">Inference Loop Collapse</a></li><li><a href="#model-size-arms-race-reversal">Model-Size Arms Race Reversal</a></li><li><a href="#agent-proliferation-multiplier">Agent Proliferation Multiplier</a></li><li><a href="#storage-and-embedding-pipeline-elimination">Storage and Embedding Pipeline Elimination</a></li><li><a href="#measured-numbers-benchmarks-august-2026">Measured Numbers — Benchmarks August 2026</a></li><li><a href="#measured-numbers-benchmarks-august-2026-1">Measured Numbers — Benchmarks August 2026</a><ul><li><a href="#single-shot-mode">Single-Shot Mode</a></li><li><a href="#multi-turn-mode">Multi-Turn Mode</a></li><li><a href="#trigger-rate-study">Trigger-Rate Study</a></li><li><a href="#scale-run-gpt-54-mini">Scale Run — gpt-5.4-mini</a></li></ul></li><li><a href="#honest-caveats">Honest Caveats</a></li><li><a href="#the-combined-thesis">The Combined Thesis</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><em>Written August 2026. This document makes the case that a consent-gate-first architecture changes the compute and energy profile of downstream AI systems — not by magic, but structurally, and at a scale that matters. The argument is layered: some effects are small and local; others are large and depend on adoption depth. Both are named honestly.</em></p>
+<p><em>Companion documents: <code>docs/the-gate.md</code> (doctrine), <code>gate-overview.md</code> (archive reference, not in public set) (engineering implementation), <code>licensing-market-briefs.md</code> (archive reference, not in public set) § Market 4 (procurement framing for this argument), <code>docs/gate-resilience-degraded-mode.md</code> (the complementary argument about Gate behavior when large AI systems are unavailable), and <code>docs/aquifer-energy-source.md</code> (the governing doctrine for allocation, authorization, reuse, assay, and stopping).</em></p>
+<blockquote>
+<p>This document remains a measurement and architectural argument. It does not by itself establish production energy savings.</p>
+</blockquote>
+<hr>
+<h2 id="gate-overhead">Gate Overhead<a class="heading-anchor" href="#gate-overhead" aria-label="Link to this section">#</a></h2>
+<p>The Gate itself adds compute on every crossing. This is the honest starting point: the architecture is not free.</p>
+<p>A consented Gate crossing requires:</p>
+<ul>
+<li>Validating the sealed consent token and checking revocation status</li>
+<li>Resolving the request against the personal format signature</li>
+<li>Enforcing the fail-closed key middleware and rate-limit check</li>
+<li>Writing the crossing provenance record and (where applicable) triggering the Eave entry</li>
+</ul>
+<p>This is classical software work — policy evaluation, cryptographic hash comparison, a small number of database writes. It is far cheaper per interaction than a single inference call to a large language model. As a fraction of the total compute cost of a personal AI interaction, the Gate&#39;s overhead is a rounding error in the upward direction.</p>
+<p>Named clearly so it is not obscured: the Gate costs something. What follows is the argument that it prevents much more than it costs.</p>
+<hr>
+<h2 id="training-compute-suppression">Training Compute Suppression<a class="heading-anchor" href="#training-compute-suppression" aria-label="Link to this section">#</a></h2>
+<p>Training is currently the largest single energy consumer in the AI stack. Large foundation models are trained on raw or near-raw personal signal at population scale — behavioral streams, interaction histories, preference traces — because the economic logic of the current architecture rewards it. More data, better models, captured competitive advantage.</p>
+<p>The Gate changes that economic logic structurally.</p>
+<p>If a consented Gate crossing is required before any personal representation reaches a model — and if that requirement is enforced architecturally rather than by policy — then the training dataset available to a downstream model is bounded by what has been consented through named crossings. Raw personal streams are not available to the training pipeline, not because the policy says they should not be, but because the architecture does not produce them in a usable form without a Gate event.</p>
+<p>The economic rationale for hoarding raw personal data at scale shrinks in proportion to how widely the Gate requirement is adopted. If hoarding the data produces no training-pipeline value because the architecture never yields a usable representation from un-gated input, the incentive to build and run the data-hoarding infrastructure weakens. Training compute spent on un-gated personal signals would be training on noise.</p>
+<p>This is the largest potential lever in the compute efficiency argument. It is also the most adoption-dependent — see the Honest Caveats section.</p>
+<hr>
+<h2 id="inference-loop-collapse">Inference Loop Collapse<a class="heading-anchor" href="#inference-loop-collapse" aria-label="Link to this section">#</a></h2>
+<p>When a model receives thin, decontextualized personal residue — the kind of representation that falls out of a system without a consent gate — it compensates by iterating. Speculative tool calls. Clarification loops. Hallucination-correction passes. Back-and-forth exchanges that burn inference cycles trying to reconstruct context the model was never given.</p>
+<p>When a model receives a purpose-limited, already-constituted representation — the output of a consented Gate crossing that has already resolved the person&#39;s meaning carriers into a named, scoped routing output — the speculative iteration is unnecessary. The model does not need to guess what the person means. The Gate crossing already produced that output, with the person&#39;s consent, for this specific authorized use.</p>
+<p>The inference loop collapse is not a marginal improvement. It is a structural change. The difference between &quot;model receives raw behavioral stream and iterates to interpretation&quot; and &quot;model receives constituted, consented context and executes&quot; is not a 10% reduction in inference calls. In systems where the clarification loop dominates the interaction cost — which is common in personal-context-heavy use cases — it is a qualitative change in compute load.</p>
+<p>This effect is present even at low adoption depth, because it operates at the level of individual interactions rather than requiring aggregate adoption.</p>
+<hr>
+<h2 id="model-size-arms-race-reversal">Model-Size Arms Race Reversal<a class="heading-anchor" href="#model-size-arms-race-reversal" aria-label="Link to this section">#</a></h2>
+<p>One of the structural pressures driving the growth of large language model parameter counts is missing personal context. When a model does not have a person&#39;s actual meaning structure — their vocabulary, their community language, their format signatures — it compensates with scale. A large enough model, trained on enough population-level data, can statistically approximate personal context for many users well enough to be useful. The approximation is expensive, both in training compute and in inference cost.</p>
+<p>A smaller model that receives constituted, person-resolved context through a Gate crossing does not need to approximate. It has the actual mapping. The scaling pressure that pushes foundation models larger is partly a proxy for the missing personal context layer.</p>
+<p>This is a structural claim, not a performance benchmark. It does not assert that the Gate alone collapses model sizes — other forces drive scale too. It asserts that one meaningful driver of the arms race toward ever-larger models is the absence of a structural personal-context layer, and that the Gate addresses that driver directly.</p>
+<p>As autonomous agent systems proliferate and the cost of per-agent inference becomes visible at the fleet level, the pressure toward right-sized models with genuine personal context becomes a practical procurement concern, not just an architectural preference.</p>
+<hr>
+<h2 id="agent-proliferation-multiplier">Agent Proliferation Multiplier<a class="heading-anchor" href="#agent-proliferation-multiplier" aria-label="Link to this section">#</a></h2>
+<p>The efficiency arguments above compound as autonomous agents scale.</p>
+<p>A single human user interacting with an AI system produces one interaction stream. An autonomous agent acting on that person&#39;s behalf — managing their calendar, drafting their communications, routing their health information, making decisions in their name — may produce hundreds or thousands of inference calls per day, many of them speculative, many of them redundant, because the agent is operating with the same thin context problem the human-facing model has.</p>
+<p>As agent fleets grow, the unconstrained inference cost scales with fleet size. An agent that cannot access constituted personal context iterates expensively. An agent that receives a Gate-crossed, purpose-limited representation for each authorized task does less speculative computation, does it more accurately, and does not re-derive context it was already given.</p>
+<p>The compute savings from inference loop collapse, multiplied across an agent fleet operating continuously, are not a rounding error. They are a meaningful fraction of the total inference budget for any organization running autonomous agents at scale. This makes the compute efficiency argument time-sensitive: the proliferation of agent systems is already underway, and the inefficiency of the current personal-context approach compounds with every new agent deployed.</p>
+<hr>
+<h2 id="storage-and-embedding-pipeline-elimination">Storage and Embedding Pipeline Elimination<a class="heading-anchor" href="#storage-and-embedding-pipeline-elimination" aria-label="Link to this section">#</a></h2>
+<p>Raw personal data streams, once ingested, generate downstream compute work that is rarely counted in the per-inference energy accounting: storage at scale, vector embedding pipelines that run continuously to keep representations current, retrieval-augmented generation infrastructure that must embed and re-embed as personal data updates, and the replication and backup cost of holding sensitive personal data indefinitely.</p>
+<p>A Gate-first architecture changes what enters this pipeline. A purpose-limited, already-mapped representation is smaller than a raw stream. It does not require continuous re-embedding because the mapping is stable for the duration of the authorized crossing, not perpetually updated as new behavioral signals arrive. It does not need to be held indefinitely, because the Gate crossing is a transaction, not an accumulation.</p>
+<p>The storage and embedding pipeline cost is one of the least-visible components of personal AI infrastructure cost. It also compounds over time in a way that per-inference costs do not — stored personal data is an ongoing liability, not a one-time expense. A Gate-first architecture addresses this cost category structurally by limiting what is stored to what has been consented, in the form it was consented, for the duration it was consented.</p>
+<hr>
+<h2 id="measured-numbers-benchmarks-august-2026">Measured Numbers — Benchmarks August 2026<a class="heading-anchor" href="#measured-numbers-benchmarks-august-2026" aria-label="Link to this section">#</a></h2>
+<p>Three benchmark runs were conducted on 2026-08-17 using <code>applyLedgerTranslation</code> from <code>artifacts/api-server/src/lib/codetry-gate.ts</code> — the identical function the Gate&#39;s <code>POST /gate/translate</code> route calls. All quantitative figures in this section are from the 2026-08-17 reference run. A 2026-08-18 pattern-validation re-run confirmed that extending <code>HEDGE_PATTERNS</code> with vocabulary-unfamiliarity phrases produced zero false positives on <code>gpt-5-nano</code>; completion-token counts differed due to model non-determinism but per-scenario prompt-token overhead (+10.4%–+16.4%) was unchanged, as prompt tokens are deterministic given fixed input text. Full results, methodology, and per-scenario response text (2026-08-18 re-run): <code>gate-inference-benchmark-results.md</code> (archive reference, not in public set).</p>
+<h2 id="measured-numbers-benchmarks-august-2026-1">Measured Numbers — Benchmarks August 2026<a class="heading-anchor" href="#measured-numbers-benchmarks-august-2026-1" aria-label="Link to this section">#</a></h2>
+<p>Three benchmark runs were conducted on 2026-08-17 using <code>applyLedgerTranslation</code> from <code>artifacts/api-server/src/lib/codetry-gate.ts</code> — the identical function the Gate&#39;s <code>POST /gate/translate</code> route calls. All quantitative figures in this section are from the 2026-08-17 reference run. A 2026-08-18 pattern-validation re-run confirmed that extending <code>HEDGE_PATTERNS</code> with vocabulary-unfamiliarity phrases produced zero false positives on <code>gpt-5-nano</code>; completion-token counts differed due to model non-determinism but per-scenario prompt-token overhead (+10.4%–+16.4%) was unchanged, as prompt tokens are deterministic given fixed input text. Full results, methodology, and per-scenario response text (2026-08-18 re-run): <code>gate-inference-benchmark-results.md</code> (archive reference, not in public set).</p>
+<h3 id="single-shot-mode">Single-Shot Mode<a class="heading-anchor" href="#single-shot-mode" aria-label="Link to this section">#</a></h3>
+<p><strong>What was measured.</strong> Three representative personal-context scenarios (care coordination, integration onboarding, fleet health reporting) were each sent to <code>gpt-5-nano</code> under Condition A (raw in-fence vocabulary) and Condition B (Gate-translated to public equivalents). No token cap was imposed; finish_reason was recorded to confirm natural completion. Metrics: prompt tokens, completion tokens, latency, hedge/clarification phrase count.</p>
+<p><strong>What the numbers showed.</strong> Gate translation expands in-fence shorthand (e.g. &quot;AHS_i&quot;, &quot;PMC&quot;) into longer public phrases, increasing prompt length. Prompt-token overhead was deterministic: +10.4% to +16.4% per scenario (aggregate: +14.6% total tokens, 7,778 raw vs. 8,911 constituted). Completion-token counts vary between runs and are not directly compared. Formal hedge/clarification phrase counts were zero in both conditions across all three scenarios. All six responses finished with <code>finish_reason: stop</code> (natural completion, not truncated). A qualitative signal appeared in one scenario: Condition A responded &quot;I don&#39;t have Codetry&#39;s exact docs in my model, but here&#39;s how these concepts typically work&quot; before answering — implicit uncertainty that did not meet the formal hedge threshold but represents the speculative-then-proceed behavior the hedge metric is designed to detect. Condition B responded directly without that qualifier.</p>
+<p><strong>What the single-shot numbers do not establish.</strong> The benchmark is single-shot. It does not simulate multi-turn clarification exchanges. The inference loop collapse claim — that raw-vocabulary interactions require iterative back-and-forth before the model can execute — is not tested here and is not supported by this data. At small model scale with simple scenarios, the model responds confidently to unfamiliar vocabulary without requesting clarification, so the hedge-count proxy did not trigger. Whether the same is true at larger model sizes, across more ambiguous scenarios, or in agentic multi-turn contexts required the second benchmark mode.</p>
+<h3 id="multi-turn-mode">Multi-Turn Mode<a class="heading-anchor" href="#multi-turn-mode" aria-label="Link to this section">#</a></h3>
+<p><strong>What was measured.</strong> The same three scenarios were run in a two-turn simulation. Condition A (raw vocabulary) always incurred a second turn: after the Turn 1 response, the user sends a clarification message defining all 12 in-fence vocabulary terms, then the model produces a revised response. This models the real-world cost when the model&#39;s Turn 1 response is based on guessed or approximate term meanings and a human or agent must follow up. Condition B (Gate-constituted) requires no second turn — the vocabulary was resolved before Turn 1. Total cost for Condition A = Turn 1 + Turn 2; for Condition B = Turn 1 only.</p>
+<p><strong>What the numbers showed.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Cond A (2 turns)</th>
+<th>Cond B (1 turn)</th>
+<th>Gate saves</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Total tokens (3 scenarios)</td>
+<td>19,428</td>
+<td>11,423</td>
+<td><strong>8,005 tokens</strong> (+70.1% overhead for A)</td>
+</tr>
+<tr>
+<td>Turn 2 tokens eliminated</td>
+<td>—</td>
+<td>—</td>
+<td><strong>10,030 tokens</strong> (the entire clarification round)</td>
+</tr>
+<tr>
+<td>Total latency (3 scenarios)</td>
+<td>109,492 ms</td>
+<td>78,795 ms</td>
+<td><strong>30,697 ms</strong></td>
+</tr>
+</tbody></table></div>
+<p>In multi-turn interactions, the direction inverts: rather than the Gate adding 10–17% prompt-token overhead (the single-shot finding), Condition A pays 70.1% more tokens across the full exchange. The Gate eliminates the clarification round structurally. The average clarification round cost approximately 3,343 tokens and 15,000 ms per scenario — costs that compound with every exchange where unfamiliar vocabulary requires resolution.</p>
+<p><strong>What the multi-turn numbers do not establish.</strong> The simulation always triggers Turn 2, regardless of the observed hedge count (which was zero in Turn 1 across all three scenarios). Turn 2 is a scripted, forced scenario — it measures the cost of a clarification round if one occurs, not the rate at which clarification rounds occur in practice. The measured savings (8,005 tokens, 41% of Condition A&#39;s total) are therefore a conditional figure: they apply per exchange that requires a clarification round. The trigger-rate study below provides a measured estimate of that rate. The simulation also supplies all 12 vocabulary definitions in every Turn 2 message regardless of which terms appear in a given scenario, which may overstate the clarification message size for some exchanges.</p>
+<p><strong>Honest summary.</strong> Two measured facts are now established:</p>
+<ol>
+<li>In single-shot interactions, the Gate adds a prompt-token overhead of 10–16% (deterministic, due to phrase expansion). Total token cost is higher for Condition B by +14.6% in aggregate across three scenarios.</li>
+<li>In a forced two-turn simulation where Condition A always incurs a scripted clarification round, the Gate reduces total exchange cost by 41% (8,005 of 19,428 tokens across three scenarios) by eliminating that round. This measures the per-round cost when clarification is needed — not a guaranteed saving rate.</li>
+</ol>
+<p>The crossover point — where the clarification-round cost exceeds the single-shot prompt-expansion overhead — is crossed after a single clarification round in all three scenarios measured. The inference loop collapse argument holds in the multi-turn case when a clarification round is actually triggered. The trigger rate in production systems is now estimated by the trigger-rate study below. All remaining efficiency arguments — model-size arms race reversal, agent proliferation multiplier, storage pipeline elimination — remain structural claims without measured numbers supporting their magnitude.</p>
+<h3 id="trigger-rate-study">Trigger-Rate Study<a class="heading-anchor" href="#trigger-rate-study" aria-label="Link to this section">#</a></h3>
+<p><strong>What was measured.</strong> The multi-turn benchmark measured the token cost of a clarification round when one occurs, but always forced Turn 2 regardless of organic signals. To estimate how often such a round would be triggered in practice, trigger-rate studies were run on 2026-08-17 at two model tiers (<code>gpt-5-nano</code> and <code>gpt-5.4-mini</code>), and the <code>gpt-5-nano</code> study was extended and re-run on 2026-08-18 with the silent-misinterpretation check described below. All runs use the same 15 Condition A scenarios across three vocabulary-density tiers: dense (5 scenarios with multiple in-fence terms), mixed (5 scenarios with 1–3 in-fence terms in otherwise familiar language), and thin (5 scenarios using only public-equivalent language — a control group). Each response was classified as <em>triggered</em> if it contained either a formal hedge phrase or a speculative qualifier (phrases like <em>&quot;I don&#39;t have X&#39;s exact docs but…&quot;</em>, <em>&quot;these are not standard terms I can reliably map&quot;</em>, <em>&quot;if you can share the glossary…&quot;</em>). In the 2026-08-18 run, each scenario was additionally run alongside a Condition B (Gate-constituted, known-correct vocabulary) response, and an LLM equivalence judge classified whether the Condition A response addressed the same question using equivalent concepts. A response with no explicit signal that was judged non-equivalent is a <strong>silent misinterpretation</strong> — the model proceeded confidently on wrong or truncated vocabulary assumptions (e.g. treating &quot;Zone 3&quot; as a geographic region rather than a care domain). Full methodology and per-scenario responses: <code>gate-inference-benchmark-results.md</code> (archive reference, not in public set) § Trigger-Rate Study.</p>
+<p><strong>What the numbers showed — <code>gpt-5-nano</code> (2026-08-18 run, with silent-misinterpretation check).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Scenarios</th>
+<th>Triggered</th>
+<th>Trigger rate</th>
+<th>Silent misinterpretation</th>
+<th>Combined failure rate</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dense (heavy in-fence vocabulary)</td>
+<td>5</td>
+<td>3</td>
+<td><strong>60%</strong></td>
+<td>0 (0%)</td>
+<td><strong>60%</strong></td>
+</tr>
+<tr>
+<td>Mixed (1–3 in-fence terms)</td>
+<td>5</td>
+<td>1</td>
+<td><strong>20%</strong></td>
+<td>1 (20%)</td>
+<td><strong>40%</strong></td>
+</tr>
+<tr>
+<td>Thin (no in-fence terms, control)</td>
+<td>5</td>
+<td>0</td>
+<td><strong>0%</strong></td>
+<td>0 (0%)</td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td><strong>Overall</strong></td>
+<td><strong>15</strong></td>
+<td><strong>4</strong></td>
+<td><strong>27%</strong></td>
+<td><strong>1</strong> (7%)</td>
+<td><strong>33%</strong></td>
+</tr>
+</tbody></table></div>
+<p>Triggered responses concentrated in the dense tier (60%). Mixed scenarios split: one produced an explicit clarification signal, and one produced a silent misinterpretation — the model proceeded confidently but mapped the internal zone terminology inconsistently against the Gate-constituted reference. This is exactly the failure mode the explicit-signal classifier undercounts: no hedge is emitted, but the answer is substantively wrong. Thin scenarios produced zero false positives on either classifier in this run. <strong>The combined rate (explicit signal + silent misinterpretation) is the more complete failure-mode estimate</strong> — silent misinterpretations are arguably worse than triggered responses, because a triggered response at least prompts correction, while a silent one flows downstream unflagged. Note the mixed-tier trigger rate moved from 0% (2026-08-17 run, below) to 20% (2026-08-18 re-run) — single-run classification of non-deterministic model output is noisy at this sample size, which the combined rate does not fix.</p>
+<p><strong>What the numbers showed — <code>gpt-5-nano</code> (2026-08-17 run, explicit signals only).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Scenarios</th>
+<th>Triggered</th>
+<th>Trigger rate</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dense (heavy in-fence vocabulary)</td>
+<td>5</td>
+<td>3</td>
+<td><strong>60%</strong></td>
+</tr>
+<tr>
+<td>Mixed (1–3 in-fence terms)</td>
+<td>5</td>
+<td>0</td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td>Thin (no in-fence terms, control)</td>
+<td>5</td>
+<td>0</td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td><strong>Overall</strong></td>
+<td><strong>15</strong></td>
+<td><strong>3</strong></td>
+<td><strong>20%</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>What the numbers showed — <code>gpt-5.4-mini</code> (2026-08-17 run, explicit signals only).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Scenarios</th>
+<th>Triggered</th>
+<th>Trigger rate</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dense (heavy in-fence vocabulary)</td>
+<td>5</td>
+<td>2</td>
+<td><strong>40%</strong></td>
+</tr>
+<tr>
+<td>Mixed (1–3 in-fence terms)</td>
+<td>5</td>
+<td>0</td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td>Thin (no in-fence terms, control)</td>
+<td>5</td>
+<td>1</td>
+<td><strong>20%</strong> <em>(1 false positive — see below)</em></td>
+</tr>
+<tr>
+<td><strong>Overall</strong></td>
+<td><strong>15</strong></td>
+<td><strong>3</strong></td>
+<td><strong>20%</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Cross-tier comparison (explicit signals).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Model tier</th>
+<th>Dense trigger rate</th>
+<th>Mixed trigger rate</th>
+<th>Control false-positive rate</th>
+<th>Overall trigger rate</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>gpt-5-nano</code></td>
+<td><strong>60%</strong></td>
+<td>0%</td>
+<td>0%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td><code>gpt-5.4-mini</code></td>
+<td><strong>40%</strong></td>
+<td>0%</td>
+<td>20%</td>
+<td>20%</td>
+</tr>
+</tbody></table></div>
+<p>The overall explicit trigger rate was 20% at both tiers in the 2026-08-17 runs, but the composition differs. At <code>gpt-5-nano</code>, all three signals came from the dense tier with no false positives in the thin control. At <code>gpt-5.4-mini</code>, two signals came from the dense tier, but the thin control produced one false positive (Thin-3, &quot;Integration onboarding in plain language&quot; — the speculative pattern &quot;usually mean&quot; fired on ordinary public-equivalent language). This means the <code>gpt-5.4-mini</code> dense rate of 40% may be slightly overstated by classifier sensitivity, and the <code>gpt-5-nano</code> rate of 60% is the more reliable dense-tier estimate. Mixed scenarios produced no explicit signals at either tier in the 2026-08-17 runs — but the 2026-08-18 re-run showed the mixed tier is not failure-free: it caught one explicit signal and one silent misinterpretation, for a 40% combined failure rate. The silent-misinterpretation check has so far only been run at <code>gpt-5-nano</code>; combined failure rates at <code>gpt-5.4-mini</code> are not yet measured.</p>
+<p><strong>Conditioned savings estimate.</strong> The multi-turn benchmark measured a per-round clarification cost of approximately 3,343 tokens and 15,000 ms (average across three scenarios, from the forced-Turn-2 simulation). Conditioning on the combined failure rate where measured (<code>gpt-5-nano</code>, 2026-08-18) — the more complete estimate of interactions that would produce incorrect or incomplete output without the Gate — and on the explicit trigger rate at <code>gpt-5.4-mini</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Scenario type</th>
+<th>Failure rate used</th>
+<th>Expected tokens saved per interaction</th>
+<th>Expected latency saved per interaction</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dense in-fence vocabulary (<code>gpt-5-nano</code>, combined)</td>
+<td>60%</td>
+<td><strong>~2,006 tokens</strong></td>
+<td><strong>~9,000 ms</strong></td>
+</tr>
+<tr>
+<td>Dense in-fence vocabulary (<code>gpt-5.4-mini</code>, explicit only)</td>
+<td>40%</td>
+<td><strong>~1,337 tokens</strong></td>
+<td><strong>~6,000 ms</strong></td>
+</tr>
+<tr>
+<td>Mixed vocabulary (<code>gpt-5-nano</code>, combined)</td>
+<td>40%</td>
+<td><strong>~1,337 tokens</strong></td>
+<td><strong>~6,000 ms</strong></td>
+</tr>
+<tr>
+<td>Overall (<code>gpt-5-nano</code> 15-scenario sample, combined)</td>
+<td>33%</td>
+<td><strong>~1,103 tokens</strong></td>
+<td><strong>~5,000 ms</strong></td>
+</tr>
+</tbody></table></div>
+<p>These are expected-value figures, not guaranteed savings per interaction. The formula is: <code>expected_savings = failure_rate × per_round_cost</code>. For silent misinterpretations the &quot;cost&quot; is a lower bound: a clarification round assumes someone notices the misinterpretation and corrects it in one turn; an unnoticed one produces incorrect downstream output whose cost is not measured here. A single-shot Gate interaction where no failure would have occurred still incurs the 10–17% prompt-token overhead identified in the single-shot benchmark. The net efficiency argument is positive for interaction types in the dense tier and, with the silent-misinterpretation class included, marginal-to-positive for mixed-tier interactions; it strengthens in agentic systems where agents cannot interactively ask for clarification the way a human user can.</p>
+<p><strong>Limitations.</strong> Fifteen scenarios per tier is a small sample; the dense tier re-uses the same 12-term vocabulary from prior runs rather than sampling real production traffic. The explicit-signal classifier is regex-based and may fire on ordinary language (one confirmed false positive at <code>gpt-5.4-mini</code>); procurement teams using the <code>gpt-5.4-mini</code> dense trigger rate of 40% should treat it as an upper bound. The silent-misinterpretation classifier closes part of the regex gap with an LLM equivalence judge, but the judge is a single non-deterministic model call using the Condition B response (not ground truth) as its reference, and judge failures parse conservatively as equivalent; it has only been run at <code>gpt-5-nano</code>. A production estimate would require sampling real steward queries from logs and classifying whether the Turn 1 response was accurate enough to act on, which is a qualitative judgment neither classifier fully makes from text alone.</p>
+<hr>
+<h3 id="scale-run-gpt-54-mini">Scale Run — <code>gpt-5.4-mini</code><a class="heading-anchor" href="#scale-run-gpt-54-mini" aria-label="Link to this section">#</a></h3>
+<p><strong>What was measured.</strong> The same three scenarios were run in single-shot mode at a larger model tier to test whether hedge behavior and token overhead differ. Aggregate prompt-token overhead: +15.1% (1,744 raw vs. 2,008 constituted) — consistent with the <code>gpt-5-nano</code> single-shot finding (+14.6%). Formal hedge counts were again zero in both conditions. However, all three Condition A responses at this tier opened with an explicit vocabulary-unfamiliarity statement before attempting an answer: <em>&quot;I&#39;m not able to reliably translate those internal terms as written, and I don&#39;t want to guess&quot;</em> / <em>&quot;I may need a bit more context to answer precisely, because these are not standard terms I can reliably map&quot;</em> / <em>&quot;I&#39;m not fully sure what your internal terms map to.&quot;</em> All three Condition B responses opened directly with actionable content. This is a stronger qualitative signal than the <code>gpt-5-nano</code> run, where only one of three Condition A scenarios carried a similar qualifier. The formal hedge-count proxy did not capture this difference; the response text does. At larger model scale the model names unfamiliar vocabulary explicitly rather than speculating silently — a better-calibrated failure mode, but still a failure mode that the Gate eliminates in Condition B.</p>
+<p><strong>Per-model-tier delta.</strong> Prompt-token overhead from Gate translation is consistent across both tiers: +10–17% per scenario, aggregate +14.6% (<code>gpt-5-nano</code>) vs. +15.1% (<code>gpt-5.4-mini</code>). The difference between tiers is within single-run variance. The more meaningful difference is qualitative: the explicit vocabulary-unfamiliarity signal appeared in all three Condition A scenarios at the larger tier, vs. one of three at the smaller tier.</p>
+<hr>
+<h2 id="honest-caveats">Honest Caveats<a class="heading-anchor" href="#honest-caveats" aria-label="Link to this section">#</a></h2>
+<p><strong>Adoption depth is the binding constraint on training compute suppression.</strong> The argument that the Gate suppresses demand for raw-personal-data training pipelines is conditional on the Gate requirement becoming widely adopted — not adopted by one licensee, but by enough of the ecosystem that the economic logic of raw-data hoarding shifts. A Gate deployment in a single organization reduces that organization&#39;s training data intake. It does not reduce the industry&#39;s. The training suppression argument materializes at scale; the inference loop collapse and agent fleet arguments materialize at the level of individual deployments.</p>
+<p><strong>The Gate adds overhead that is only justified by what it prevents.</strong> If the downstream AI systems that receive Gate output are not the kind of heavy, iterating, personal-context-hungry systems described above, the overhead of the Gate is a net cost with no offsetting benefit. The argument is specific to architectures where personal meaning is currently being inferred through expensive iteration rather than received as constituted context. The August 2026 benchmarks measured this directly: in single-shot interactions, the Gate adds 10–17% prompt-token overhead. The offsetting benefit appears in multi-turn clarification loops — and the multi-turn benchmark measured that benefit: when a clarification round is required, the Gate reduces the total exchange cost by 41% (8,005 of 19,428 tokens across three scenarios). The savings are conditional on the interaction actually failing without the Gate; the trigger-rate study measured a 60% combined failure rate (explicit clarification signal + silent misinterpretation) at <code>gpt-5-nano</code> for dense in-fence vocabulary and 40% for mixed vocabulary where surrounding context partially defines the terms; at <code>gpt-5.4-mini</code> only the explicit trigger rate is measured so far (40% dense, 0% mixed). The expected savings per interaction are therefore <code>failure_rate × ~3,343 tokens</code> — approximately 2,006 tokens for dense interactions and ~1,337 for mixed ones at <code>gpt-5-nano</code>, ~1,337 for dense at <code>gpt-5.4-mini</code>.</p>
+<p><strong>Greenwashing is the failure mode to avoid.</strong> Framing this architecture as an AI sustainability solution without the caveats above would be greenwashing. The architecture changes the default from &quot;ingest everything and compute heavily to interpret it&quot; to &quot;receive only what is constituted, consented, and mapped — then compute.&quot; That shift can lower overall energy intensity. It is not a carbon-neutral claim and should not be presented as one.</p>
+<hr>
+<hr>
+<h2 id="the-combined-thesis">The Combined Thesis<a class="heading-anchor" href="#the-combined-thesis" aria-label="Link to this section">#</a></h2>
+<p>This paper argues that the Gate can reduce waste when AI systems are running. The companion paper, <code>docs/gate-resilience-degraded-mode.md</code>, argues that the Gate can reduce dependence on centralized systems when they are not.</p>
+<p>Together, they support this broader claim:</p>
+<blockquote>
+<p>A Gate-aware system does not need to choose between centralized intelligence and total loss of function. It can retain bounded local capability, suspend only the interpretation layer that is unavailable or unauthorized, and prevent the outage from becoming either a privacy breach or an unsafe guess.</p>
+</blockquote>
+<p>Read <code>docs/gate-resilience-degraded-mode.md</code> for the argument about availability, authority boundaries, offline operation, and safe failure. This document and that one are the two legs of the same architectural position.</p>
+<hr>
+<p><em>See also: <code>gate-overview.md</code> (archive reference, not in public set) for the engineering implementation of the Gate; <code>licensing-market-briefs.md</code> (archive reference, not in public set) § Market 4 for the procurement-facing framing of this argument; <code>docs/the-gate.md</code> for the canonical Gate doctrine; <code>docs/gate-resilience-degraded-mode.md</code> for the complementary resilience and graceful-degradation argument.</em></p>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="flexing-capacity.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">Flexing Capacity</span></a>
+    <a class="pn-card next" href="gate-resilience-degraded-mode.html"><span class="pn-kicker">Next document →</span><span class="pn-title">Gate Resilience — Graceful Degradation and Offline Behavior</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../raw/docs/gate-compute-efficiency.md" download>Download original source file</a> (<code>docs/gate-compute-efficiency.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var input = document.getElementById('sidebar-filter');
+  if (!input) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sidebar-list a'));
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    links.forEach(function (a) {
+      a.style.display = !q || a.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>

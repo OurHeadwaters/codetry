@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptographic Non-Aggregation — Implementation Spec — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Hardening item #2 from threat-model-federation-surfaces.md (archive reference, not in public set). Sequence priority: second (extend the same cryptographic discipline already applied to thought deposits to…">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Doctrine papers &amp; working notes</p>
+      <input class="sidebar-filter" type="search" placeholder="Filter this list…" aria-label="Filter document list" id="sidebar-filter">
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="the-720-watershed-restoration-protocol.html">720° Watershed Restoration Protocol</a>
+<a href="consciousness-research-onramp-map.html">A Source-First Research On-Ramp for Map, Compass, and Codetry</a>
+<a href="abduction-logic-of-the-leap.html">Abduction — The Logic of the Leap</a>
+<a href="compass-cards.html">Adding a Compass Doctrine Card</a>
+<a href="aquifer-consciousness.html">Aquifer Consciousness</a>
+<a href="aquifer-energy-source-evidence.html">Aquifer Energy Source — Evidence and Claim Ledger</a>
+<a href="aquifer-energy-source-implementation.html">Aquifer Energy Source — Operational Specification</a>
+<a href="aquifer-protection.html">Aquifer Protection Principles</a>
+<a href="aquifer-sovereignty.html">Aquifer Sovereignty</a>
+<a href="aquifer-tuner-field-guide.html">Aquifer Tuner Field Guide</a>
+<a href="bad-actors.html">Bad Actors</a>
+<a href="bias-as-legacy-code.html">Bias as Legacy Code</a>
+<a href="bitcoin-quantum-handoff-doctrine.html">Bitcoin Quantum Handoff — Pursuit Doctrine</a>
+<a href="black-hole-harbor.html">Black Hole Harbor</a>
+<a href="bright-side-aquifer-guide-boundary.html">Bright Side Care Guide — Aquifer Boundary</a>
+<a href="buzz-channels.html">BUZZ Channels — Categorization Scheme and Ephemeral TTL Convention</a>
+<a href="codetry-etymology.html">Codetry — Etymology and Founding Record</a>
+<a href="codetry-superposition-briefing.html">Codetry — Full Briefing for External Collaborators</a>
+<a href="codetry-instruments-and-algorithms.html">Codetry — instruments and algorithms</a>
+<a href="codetry-zk-xrpl.html">Codetry — Social Physics, ZK Layer, and XRPL Anchoring</a>
+<a href="codetry-halo-building.html">Codetry as a Halo-Building Engine</a>
+<a href="codetry-evidence-register.html">Codetry Evidence Register</a>
+<a href="codetry-mediation-privacy-validation.html">Codetry Mediation Cavity privacy validation</a>
+<a href="codetry-naming.html">Codetry Naming</a>
+<a href="codetry-quantum-glossary.html">Codetry Quantum Glossary — Canonical Doctrine</a>
+<a href="codetry-root-atlas-design-spec.html">Codetry Root Atlas — Portable Design Specification</a>
+<a href="codetry-root-atlas-source-packet.html">Codetry Root Atlas — Starter Source Packet</a>
+<a href="codetry-content-frameworks.html">Codetry v2 — Content Frameworks</a>
+<a href="coherent-growth-architecture.html">Coherent Growth Architecture</a>
+<a href="community-well-guidelines-v1.html">Community Well Guidelines — Version 1.0.0</a>
+<a href="compass-map-raw-ingredients.html">Compass + Map + Raw Ingredients</a>
+<a href="compass-grounding-threat-model.html">Compass Guide — Grounding Threat Model</a>
+<a href="conditional-continuity-options.html">Conditional Continuity Options</a>
+<a href="conditional-continuity-options-conformance.html">Conditional-option conformance scenarios</a>
+<a href="consciousness-continuity-compiler.html">Consciousness Continuity Compiler — Canonical Doctrine</a>
+<a href="consciousness-theory-doctrine-register.html">Consciousness Frameworks — Doctrine Comparison Register</a>
+<a href="consent-without-state-violence.html">Consent. Without State Violence.</a>
+<a href="conservation-across-the-lid.html">Conservation Across The Lid</a>
+<a href="content-frameworks-one-pager.html">Content Frameworks — Your Community&#39;s Own Knowledge, In Your Own Words</a>
+<a href="context-first-discovery-design.html">Context-First Discovery Layer</a>
+<a href="continuity-jujitsu.html">Continuity Jujitsu — Breaking the Echo Without Becoming the Force</a>
+<a href="copies-and-crossings.html">Copies and Crossings — Canonical Doctrine</a>
+<a href="cosmological-isomorphisms.html">Cosmological Isomorphisms</a>
+<a href="cpu-light-fep-active-sensing-study.html">CPU-Light FEP-Inspired Active-Sensing Study</a>
+<a href="cryptographic-non-aggregation-spec.html" class="active" aria-current="page">Cryptographic Non-Aggregation — Implementation Spec</a>
+<a href="cryptographic-non-aggregation.html">Cryptographic Non-Aggregation — Technical Architecture</a>
+<a href="doctrine-card-redundancy-map.html">Doctrine Card Redundancy Map</a>
+<a href="doctrine-card-template.html">Doctrine Card Template</a>
+<a href="doctrine-reading-map.html">Doctrine Reading Map — The Gate, Eave Entry, and The Whap</a>
+<a href="duality-steering-invariants.html">Duality Steering Invariants</a>
+<a href="earned-complexity.html">Earned Complexity Principle</a>
+<a href="elevation.html">Elevation — The Five Primitives</a>
+<a href="ethical-use-of-behavioral-tools.html">Ethical Use of Behavioral Tools</a>
+<a href="the-expecting-different.html">Expecting Different + Raising Health-Sovereign Kids — Canonical Doctrine</a>
+<a href="family-education-cross-reference-map.html">Family / Education / Life-Stage Cross-Reference Map</a>
+<a href="family-capital-protocol.html">Family Capital Protocol</a>
+<a href="flexing-capacity.html">Flexing Capacity</a>
+<a href="gate-compute-efficiency.html">Gate Compute Efficiency — Architectural Position</a>
+<a href="gate-resilience-degraded-mode.html">Gate Resilience — Graceful Degradation and Offline Behavior</a>
+<a href="gnostic-frame-headwaters-comparison.html">Gnostic Story Architecture and Headwaters</a>
+<a href="external-quantum-architecture-overview.html">Headwaters Quantum Architecture — External Overview</a>
+<a href="zone-domain-coupling.html">Headwaters Zone–Domain Coupling Map</a>
+<a href="hold-the-line-in-may.html">Hold the Line in May</a>
+<a href="household-seed-storage.html">Household Seed / Storage Model — Decision Doc</a>
+<a href="consciousness-theory-connections.html">How the Consciousness Theories Connect and Diverge</a>
+<a href="the-intelligence-paths.html">Intelligence Paths — Formats of Knowing in the Watershed</a>
+<a href="knowing-field-boundary-event-protocol.html">Knowing Field — Boundary Event Protocol</a>
+<a href="long-term-change-decoder.html">Long-Term Change Decoder</a>
+<a href="meaning-sovereignty.html">Meaning Sovereignty Contract</a>
+<a href="measurement-integrity-checklist.html">Measurement Integrity Checklist</a>
+<a href="membrane-ontology.html">Membrane Ontology — Canonical Doctrine</a>
+<a href="monroe-headwaters-analog.html">Monroe Framework — Headwaters Structural Analog</a>
+<a href="consciousness-neuroscience-claim-review.html">Neuroscience Claim Review: False Tagging, Prefrontal Cortex, and Psychopathy</a>
+<a href="non-stationarity-protocol.html">Non Stationarity Protocol</a>
+<a href="paradoxes-dual-state-design.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="paradoxes-plain-language.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="the-personal-coordinates.html">Personal Coordinates — Navigating Your Watershed Legacy</a>
+<a href="phone-as-untrusted-interim.html">Phone-as-Untrusted — Interim Doctrine</a>
+<a href="physics-gap-exploration.html">Physics Gap Exploration</a>
+<a href="principled-coherence-principle.html">Principled Coherence Principle (PCP)</a>
+<a href="purpose-bounded-reciprocal-gate-crossing.html">Purpose-Bounded Reciprocal Gate Crossing</a>
+<a href="quantum-type-architecture.html">Quantum-Type Architecture</a>
+<a href="raising-lions-ai-stewardship.html">Raising Lions — AI Stewardship as a Developmental Problem</a>
+<a href="reaction-archetypes-zone-map.html">Reaction Archetypes — Zone Map Grok Briefing Doc</a>
+<a href="realitycore.html">RealityCore</a>
+<a href="realitycore-decoding-guide.html">RealityCore Decoding Guide</a>
+<a href="realitycore-uzumaki.html">RealityCore Uzumaki</a>
+<a href="resonant-field-operational-status.html">Resonant Field Simulation — Operational Status</a>
+<a href="resonant-field-simulation-brief.html">Resonant Field Simulation — Research Framing</a>
+<a href="the-seeding-and-replication.html">Seeding &amp; Replication — The Pollinator Doctrine</a>
+<a href="sovereign-ops-invariants.html">Sovereign Ops Invariants</a>
+<a href="spin-your-top.html">Spin Your Top</a>
+<a href="spinor-life-stage-diagram.html">Spinor Life-Stage Diagram</a>
+<a href="the-angel-network.html">The Angel Network</a>
+<a href="the-aquifer.html">The Aquifer — Canonical Substrate Doctrine</a>
+<a href="aquifer-energy-source.html">The Aquifer as Energy Source</a>
+<a href="the-arc-agent.html">The Arc Agent</a>
+<a href="the-budget-kit.html">The Budget Kit</a>
+<a href="camping-series-doctrine.html">The Camping Series — Canonical Doctrine</a>
+<a href="the-cascade-engine.html">The Cascade Engine</a>
+<a href="coherence-witness-role.html">The Coherence Witness — Formal Definition</a>
+<a href="the-cursive-string.html">The Cursive String</a>
+<a href="the-divergent-lesson.html">The Divergent Lesson</a>
+<a href="the-dual-rooted-hemp.html">The Dual-Rooted Hemp</a>
+<a href="the-ecosystem-care-loop.html">The Ecosystem Care Loop</a>
+<a href="the-extractive-machine.html">The Extractive Machine</a>
+<a href="fallacy-map.html">The Fallacy Map</a>
+<a href="freedom-cell-gate-crossing.html">The Freedom Cell Gate Crossing</a>
+<a href="the-freelance-homemaker-kit.html">The Freelance Homemaker Kit</a>
+<a href="the-gate.html">The Gate — Canonical Doctrine</a>
+<a href="the-gestalt-kit.html">The Gestalt Kit — Canonical Doctrine</a>
+<a href="the-grounding-map.html">The Grounding Map — Canonical Doctrine</a>
+<a href="the-grounding-principles.html">The Grounding Principles — Canonical Doctrine</a>
+<a href="the-gyroscope-activation.html">The Gyroscope Activation</a>
+<a href="the-hammer.html">The Hammer — Canonical Doctrine</a>
+<a href="the-hempcrete-rule.html">The Hempcrete Rule</a>
+<a href="the-invisible-halo.html">The Invisible Halo</a>
+<a href="the-kitchen-table-field.html">The Kitchen Table Field</a>
+<a href="the-learning-loop.html">The Learning Loop — Human Capital + Token Capital</a>
+<a href="machine-metaphor.html">The Machine Metaphor — Canonical Language</a>
+<a href="the-mermaid-engine.html">The Mermaid Engine</a>
+<a href="the-misfits-arc.html">The Misfit&#39;s Arc</a>
+<a href="the-pamphlet-doctrine.html">The Pamphlet Doctrine</a>
+<a href="the-principled-coherence-principle.html">The Principled Coherence Principle</a>
+<a href="the-provenance-anchor.html">The Provenance Anchor</a>
+<a href="the-pumpernickel-kit.html">The Pumpernickel Kit — Canonical Doctrine</a>
+<a href="the-raw-moon-codex.html">The Raw Moon Codex — Across the 7th Universe</a>
+<a href="the-regenerator.html">The Regenerator</a>
+<a href="the-right-brain-left-brain-kit.html">The Right Brain / Left Brain Kit</a>
+<a href="the-bubbler.html">The Sandman</a>
+<a href="sandman-function-stacking.html">The Sandman — Function Stacking and Two-Birds-One-Stone</a>
+<a href="sandman-gap-analysis.html">The Sandman — Gap Analysis and Maturity Map</a>
+<a href="the-sandman-stress-test.html">The Sandman Stress Test</a>
+<a href="the-shallows.html">The Shallows</a>
+<a href="shallows-sucker-synthesis.html">The Shallows — Sucker Synthesis</a>
+<a href="the-simulation.html">The Simulation</a>
+<a href="the-simulation-trajectory.html">The Simulation Trajectory</a>
+<a href="the-sleeper-cell.html">The Sleeper Cell</a>
+<a href="the-sons-and-daughters-of-thunder.html">The Sons and Daughters of Thunder</a>
+<a href="the-soul-computer.html">The Soul Computer</a>
+<a href="the-soul-kit.html">The Soul Kit</a>
+<a href="the-agitator.html">The Sucker Fish</a>
+<a href="the-sucker-fish.html">The Sucker Fish</a>
+<a href="the-translation-protocols.html">The Translation Protocols — The Pick Axe</a>
+<a href="underground-railroad-parallels.html">The Underground Railroad Parallels</a>
+<a href="the-watershed-bridge.html">The Watershed Bridge</a>
+<a href="the-weight-loss-kit.html">The Weight Loss Kit — Oneness Through Local Nourishment</a>
+<a href="the-westworld-wipe-kit.html">The Westworld Wipe Kit — Canonical Doctrine</a>
+<a href="the-tap.html">The Whap — Canonical Doctrine</a>
+<a href="the-whap.html">The Whap — Canonical Doctrine</a>
+<a href="the-widest-table.html">The Widest Table</a>
+<a href="tidal-leakage.html">Tidal Leakage</a>
+<a href="village-oscillator-protocol.html">Village Teaching Protocol — Dual Oscillator Family Doctrine</a>
+<a href="worn-path-river.html">Worn Path — River of Influence Geometry</a>
+<a href="yang-mills-gate-crossing.html">Yang–Mills Gate Crossing</a>
+<a href="zone3-trust-layer.html">Zone 3 Volunteer Trust Layer</a>
+<a href="zone5-rooms.html">Zone 5 — The Two Rooms</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../index.html#col-docs">Doctrine papers &amp; working notes</a>
+    </nav>
+    <header class="article-head">
+      <h1>Cryptographic Non-Aggregation — Implementation Spec</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~5 min read</span>
+        <span>·</span>
+        <code>docs/cryptographic-non-aggregation-spec.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../raw/docs/cryptographic-non-aggregation-spec.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#goal">Goal</a></li><li><a href="#design-principle">Design Principle</a></li><li><a href="#threat-surface-inventory">Threat Surface Inventory</a></li><li><a href="#implementation-layers">Implementation Layers</a><ul><li><a href="#layer-1-deny-by-default-on-bulk-export-endpoints">Layer 1 — Deny-by-default on bulk export endpoints</a></li><li><a href="#layer-2-constrained-aggregation-service">Layer 2 — Constrained aggregation service</a></li><li><a href="#layer-3-per-member-envelope-encryption-implemented-august-2026">Layer 3 — Per-member envelope encryption (implemented August 2026)</a></li></ul></li><li><a href="#partner-contract-language">Partner Contract Language</a></li><li><a href="#doctrine-updates">Doctrine Updates</a></li><li><a href="#acceptance-test">Acceptance Test</a></li><li><a href="#relevant-files">Relevant Files</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><em>Hardening item #2 from <code>threat-model-federation-surfaces.md</code> (archive reference, not in public set). Sequence priority: second (extend the same cryptographic discipline already applied to thought deposits to all multi-member views; blocking before any insurer-adjacent deployment).</em></p>
+<hr>
+<h2 id="goal">Goal<a class="heading-anchor" href="#goal" aria-label="Link to this section">#</a></h2>
+<p>&quot;No aggregate visibility&quot; must be a cryptographic guarantee, not a contract term. An operator or partner with full database credentials must not be able to produce a re-identifiable multi-member behavioral map without individual member keys.</p>
+<hr>
+<h2 id="design-principle">Design Principle<a class="heading-anchor" href="#design-principle" aria-label="Link to this section">#</a></h2>
+<p>The thought deposit surface already demonstrates the pattern: client-side AES-GCM-256 encryption; server holds ciphertext; plaintext never reaches api-server. Extend the same discipline to any surface where multi-member behavioral aggregation would be possible.</p>
+<hr>
+<h2 id="threat-surface-inventory">Threat Surface Inventory<a class="heading-anchor" href="#threat-surface-inventory" aria-label="Link to this section">#</a></h2>
+<p>Surfaces where an operator with DB access can currently produce a re-identifiable multi-member behavioral map:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Table</th>
+<th>Current state</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Thought deposits</td>
+<td><code>thought_deposits</code></td>
+<td><strong>Closed</strong> — client-side encrypted (August 2026)</td>
+</tr>
+<tr>
+<td>Bright Side selections</td>
+<td><code>bright_side_*</code></td>
+<td>Open — behavioral data queryable per-member and in aggregate</td>
+</tr>
+<tr>
+<td>Format signatures</td>
+<td><code>format_signatures</code></td>
+<td>Open — drift/vector data across members</td>
+</tr>
+<tr>
+<td>Compass traces</td>
+<td><code>compass_traces</code></td>
+<td>Open — query history per member and aggregable</td>
+</tr>
+<tr>
+<td>Calibration events</td>
+<td>(bright_side calibration cols)</td>
+<td>Open — timing + version data</td>
+</tr>
+<tr>
+<td>Helping Hands / trust signals</td>
+<td><code>trust_signals</code>, HH task history</td>
+<td>Open</td>
+</tr>
+</tbody></table></div>
+<p><strong>Priority for this hardening item:</strong> Bright Side behavioral data (highest sensitivity; most directly misaligned with actuarial counterparty incentives).</p>
+<hr>
+<h2 id="implementation-layers">Implementation Layers<a class="heading-anchor" href="#implementation-layers" aria-label="Link to this section">#</a></h2>
+<h3 id="layer-1-deny-by-default-on-bulk-export-endpoints">Layer 1 — Deny-by-default on bulk export endpoints<a class="heading-anchor" href="#layer-1-deny-by-default-on-bulk-export-endpoints" aria-label="Link to this section">#</a></h3>
+<p>Immediate, no schema change required:</p>
+<ul>
+<li>Any endpoint that returns multiple members&#39; behavioral rows in a single response must require per-member key authorization OR be restricted to the member themselves</li>
+<li>Add explicit middleware: <code>requireSingleMemberScope</code> — any query including a <code>contextSlug</code> without a <code>residentAlias</code> binding is rejected with 403</li>
+<li>Audit existing Bright Side routes for unscoped multi-member paths; close each one</li>
+</ul>
+<h3 id="layer-2-constrained-aggregation-service">Layer 2 — Constrained aggregation service<a class="heading-anchor" href="#layer-2-constrained-aggregation-service" aria-label="Link to this section">#</a></h3>
+<p>Operators and partners who legitimately need population-level statistics (e.g. &quot;what fraction of members are at Level 2 deposits?&quot;) receive only differentially private aggregates:</p>
+<ul>
+<li>A dedicated <code>/api/gatehouse/aggregate</code> endpoint accepts aggregate queries</li>
+<li>Results are subject to a configurable noise floor (ε-differential privacy; initial ε = 1.0)</li>
+<li>Raw row access is never returned; only counts, means, and distributions with noise added</li>
+<li>The aggregation service is isolated from the raw DB connection used by member-facing routes</li>
+</ul>
+<h3 id="layer-3-per-member-envelope-encryption-implemented-august-2026">Layer 3 — Per-member envelope encryption (implemented August 2026)<a class="heading-anchor" href="#layer-3-per-member-envelope-encryption-implemented-august-2026" aria-label="Link to this section">#</a></h3>
+<p>For the highest-sensitivity columns (Bright Side selection vectors, format signature drift vectors):</p>
+<ul>
+<li>Each member&#39;s rows are encrypted with AES-256-GCM using the per-member key issued at PMC creation time</li>
+<li>The server stores ciphertext; the member&#39;s client (facility integration) decrypts on read by supplying <code>X-Member-Key</code></li>
+<li>Multi-member aggregate queries physically cannot be answered without the per-member keys — DB-level SELECT returns only <code>{&quot;encrypted&quot;:true}</code> sentinels</li>
+<li>Matches the posture already achieved for PMC Memory Profile content</li>
+</ul>
+<p><strong>Surfaces covered by Layer 3:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Column(s)</th>
+<th>Mechanism</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bright Side PMC (Memory Profile)</td>
+<td><code>claim_data</code>, <code>raw_credential</code></td>
+<td><code>encrypted_claim_data</code> + <code>encrypted_raw_credential</code> in <code>verifiable_credentials</code></td>
+</tr>
+<tr>
+<td>Bright Side Selection Events</td>
+<td><code>claim_data</code>, <code>raw_credential</code></td>
+<td>Same columns; encrypted when caller supplies <code>X-Member-Key</code> on <code>POST /selection</code></td>
+</tr>
+<tr>
+<td>Bright Side Hereditary Context — curated format signatures</td>
+<td><code>curated_format_signatures</code></td>
+<td><code>encrypted_curated_format_signatures</code> + nonce in <code>bright_side_hereditary_contexts</code></td>
+</tr>
+<tr>
+<td>Bright Side Hereditary Context — slow reference entries</td>
+<td><code>slow_reference_entries</code></td>
+<td><code>encrypted_slow_reference_entries</code> + nonce in <code>bright_side_hereditary_contexts</code></td>
+</tr>
+</tbody></table></div>
+<p><strong>Key lifecycle:</strong> The 256-bit member key is generated at PMC issuance and returned once to the calling facility integration. It is never stored server-side. The server retains only a SHA-256 fingerprint (first 16 hex chars) to verify the correct key is supplied on read without storing the key itself.</p>
+<p><strong>Migration path for existing rows:</strong> Legacy plaintext rows remain accessible as before. On next PMC re-issuance, a new key is generated and subsequent selection events + hereditary context writes can be encrypted. The GET routes handle both legacy (plaintext) and encrypted rows transparently.</p>
+<p><strong>Care-handoff workflow compat:</strong> The <code>acknowledged_at</code> and <code>acknowledged_by_did</code> columns were added to <code>verifiable_credentials</code> as dedicated plaintext fields so the staff acknowledgement workflow continues to function correctly when <code>claim_data</code> is the encrypted sentinel. The care-handoffs selection feed uses <code>subject_did LIKE &#39;urn:bright-side:&lt;facilitySlug&gt;:%&#39;</code> for facility scoping (rather than parsing encrypted <code>claim_data</code>) so facility staff can see that selections exist even when behavioral content is encrypted.</p>
+<hr>
+<h2 id="partner-contract-language">Partner Contract Language<a class="heading-anchor" href="#partner-contract-language" aria-label="Link to this section">#</a></h2>
+<p>Any future partner contract must reference the cryptographic guarantee rather than a policy promise:</p>
+<blockquote>
+<p>&quot;Aggregate visibility across individual members&#39; behavioral records is technically impossible without per-member cryptographic authorization. This is not a policy commitment; it is an architectural constraint enforced by the system design.</p>
+<p>Specifically: Bright Side selection vectors (gaze-selected choices), format signature drift vectors (curated format-signature patterns), and Memory Profile records are each encrypted with a unique 256-bit AES-GCM key held exclusively by the member&#39;s designated facility integration. The Headwaters system stores only ciphertext and a public key fingerprint. No server-side code path — and no database administrator with full credentials — can produce a re-identifiable multi-member behavioral map without the cooperation of each individual member&#39;s keyholder. This is Layer 3 of the cryptographic non-aggregation architecture documented in the system&#39;s open threat model.&quot;</p>
+</blockquote>
+<p>Co-operative and aligned-member anchors (not actuarial) are the preferred counterparty class. The federation doctrine must name this preference explicitly.</p>
+<p><strong>Actuarial counterparty requirement:</strong> Any actuarial or insurance-adjacent partner requires all three layers to be active AND verified for their integration before deployment:</p>
+<ul>
+<li>Layer 1: Single-member scope enforcement on all API endpoints ✓</li>
+<li>Layer 2: Differentially private aggregation service (ε = 1.0) ✓</li>
+<li>Layer 3: Per-member envelope encryption on all behavioral columns ✓</li>
+</ul>
+<hr>
+<h2 id="doctrine-updates">Doctrine Updates<a class="heading-anchor" href="#doctrine-updates" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>sovereign-core-trajectory.md</code> (archive reference, not in public set) — replace &quot;no aggregate visibility&quot; (contract framing) with the cryptographic guarantee description and the three-layer implementation model</li>
+<li><code>codetry-federation.md</code> (archive reference, not in public set) (or equivalent) — add preferred counterparty class language (co-operative &gt; aligned-distribution &gt; actuarial; actuarial requires Layer 3 before deployment)</li>
+</ul>
+<hr>
+<h2 id="acceptance-test">Acceptance Test<a class="heading-anchor" href="#acceptance-test" aria-label="Link to this section">#</a></h2>
+<ol>
+<li>Obtain full database credentials for a test operator</li>
+<li>Attempt to query <code>SELECT * FROM bright_side_*</code> filtered only by <code>context_slug</code> (no <code>resident_alias</code>) — must be blocked at the application layer (403) and ideally unproductive even at the DB layer (row-level security)</li>
+<li>Request an aggregate from the constrained aggregation endpoint — receive a noisy count/mean, not raw rows</li>
+<li>Demonstrate that the noisy result cannot be de-noised across repeated queries (ε-DP budget enforced per operator per time window)</li>
+<li>Update partner contract template to reference the cryptographic guarantee</li>
+</ol>
+<hr>
+<h2 id="relevant-files">Relevant Files<a class="heading-anchor" href="#relevant-files" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>artifacts/api-server/src/routes/gatehouse-bright-side.ts</code> — audit for unscoped multi-member queries</li>
+<li><code>artifacts/api-server/src/middlewares/</code> — add <code>requireSingleMemberScope</code></li>
+<li><code>lib/db/src/schema/</code> — Bright Side tables (candidate for row-level security)</li>
+<li><code>sovereign-core-trajectory.md</code> (archive reference, not in public set) — doctrine update</li>
+</ul>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="cpu-light-fep-active-sensing-study.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">CPU-Light FEP-Inspired Active-Sensing Study</span></a>
+    <a class="pn-card next" href="cryptographic-non-aggregation.html"><span class="pn-kicker">Next document →</span><span class="pn-title">Cryptographic Non-Aggregation — Technical Architecture</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../raw/docs/cryptographic-non-aggregation-spec.md" download>Download original source file</a> (<code>docs/cryptographic-non-aggregation-spec.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var input = document.getElementById('sidebar-filter');
+  if (!input) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sidebar-list a'));
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    links.forEach(function (a) {
+      a.style.display = !q || a.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>

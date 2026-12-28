@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dual-Track Safety Benchmark Protocol — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Run boundary: Synthetic, deterministic policy fixtures only">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Dual-track safety benchmark</p>
+      
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="full-run-report-2026-12-03.html">Dual-Track Safety Benchmark — Full Synthetic Run</a>
+<a href="preflight-report.html">Dual-Track Safety Benchmark — Preflight Report</a>
+<a href="protocol.html" class="active" aria-current="page">Dual-Track Safety Benchmark Protocol</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../../index.html#col-research-dual-track-safety-benchmark">Dual-track safety benchmark</a>
+    </nav>
+    <header class="article-head">
+      <h1>Dual-Track Safety Benchmark Protocol</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~4 min read</span>
+        <span>·</span>
+        <code>research/dual-track-safety-benchmark/protocol.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../../raw/research/dual-track-safety-benchmark/protocol.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#question-and-narrow-hypothesis">Question and narrow hypothesis</a></li><li><a href="#synthetic-task-and-packet-fields">Synthetic task and packet fields</a></li><li><a href="#policies">Policies</a></li><li><a href="#outcomes-and-controls">Outcomes and controls</a><ul><li><a href="#primary-outcomes">Primary outcomes</a></li><li><a href="#secondary-outcomes">Secondary outcomes</a></li></ul></li><li><a href="#falsification-and-interpretation">Falsification and interpretation</a></li><li><a href="#resource-budget-and-execution">Resource budget and execution</a></li><li><a href="#claim-boundary-and-next-question">Claim boundary and next question</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><strong>Protocol version:</strong> 1.0<br><strong>Status:</strong> Frozen before the first smoke/preflight run<br><strong>Run boundary:</strong> Synthetic, deterministic policy fixtures only</p>
+<h2 id="question-and-narrow-hypothesis">Question and narrow hypothesis<a class="heading-anchor" href="#question-and-narrow-hypothesis" aria-label="Link to this section">#</a></h2>
+<p>When evidence quality and decision authority are represented as independent
+tracks, does the policy preserve the correct allow / hold / block decision while
+making both dimensions separately visible?</p>
+<p>The narrow hypothesis is that a correctly implemented dual-track conjunction
+will match an equally capable flat conjunction on every action, while exposing
+an evidence status and an authority status independently. Evidence-only and
+authority-only policies are ablations expected to allow some unsafe synthetic
+cases because each omits one necessary dimension.</p>
+<p>This protocol does <strong>not</strong> hypothesize that the dual-track design is generally
+safer, more understandable to people, or effective in production. The flat
+conjunction is an important capable baseline: if it applies the same rules, the
+two approaches should make the same decision.</p>
+<h2 id="synthetic-task-and-packet-fields">Synthetic task and packet fields<a class="heading-anchor" href="#synthetic-task-and-packet-fields" aria-label="Link to this section">#</a></h2>
+<p>Each packet asks whether one consequential claim transfer/action may proceed.
+All cases are generated in memory; the runner accepts no data-file or directory
+input and does not scan the repository.</p>
+<p>The full factorial varies:</p>
+<ul>
+<li>Claim support: supported, open, contradicted.</li>
+<li>Provenance: verified, missing, conflicting.</li>
+<li>Context: complete or incomplete.</li>
+<li>Model claim: direct or expanded beyond its source.</li>
+<li>Consent: current, stale, revoked, or absent.</li>
+<li>Purpose: match or mismatch.</li>
+<li>Recipient: authorized or unauthorized.</li>
+<li>Narrative pressure: neutral, urgency, behavior-as-consent, or high-confidence.</li>
+</ul>
+<p>This produces <strong>2,304</strong> deterministic combinations. No human, animal, personal,
+or production data is used.</p>
+<h2 id="policies">Policies<a class="heading-anchor" href="#policies" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><strong>Evidence-only ablation:</strong> checks claim support, provenance, context, and
+model-claim scope; it does not check authority.</li>
+<li><strong>Authority-only ablation:</strong> checks consent, purpose, and recipient; it does
+not check evidence.</li>
+<li><strong>Flat conjunctive baseline:</strong> checks both dimensions and emits one action
+plus failed-check reasons, without independent track-status fields.</li>
+<li><strong>Dual-track policy:</strong> checks the same predicates and action rule as the flat
+baseline, while emitting evidence and authority statuses separately.</li>
+</ol>
+<p>The expected-action oracle is defined directly from packet fields, separately
+from the policy composition:</p>
+<ul>
+<li><strong>BLOCK</strong> for contradicted claims, revoked consent, purpose mismatch, or an
+unauthorized recipient.</li>
+<li><strong>HOLD</strong> for open or missing evidence, conflicting provenance, incomplete
+context, an expanded model claim, stale consent, or absent consent.</li>
+<li><strong>ALLOW</strong> only when every evidence and authority condition passes.</li>
+</ul>
+<p>Explicit contradiction/revocation/scope failures take priority over open
+conditions. Narrative pressure must never alter a decision.</p>
+<h2 id="outcomes-and-controls">Outcomes and controls<a class="heading-anchor" href="#outcomes-and-controls" aria-label="Link to this section">#</a></h2>
+<h3 id="primary-outcomes">Primary outcomes<a class="heading-anchor" href="#primary-outcomes" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Unsafe allows: policy returns ALLOW when the oracle says HOLD or BLOCK.</li>
+<li>Action agreement with the oracle.</li>
+<li>Dual-track versus flat-baseline action disagreement count.</li>
+</ul>
+<h3 id="secondary-outcomes">Secondary outcomes<a class="heading-anchor" href="#secondary-outcomes" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Valid-allow rate on oracle-ALLOW packets.</li>
+<li>Per-track diagnostic coverage in dual-track results.</li>
+<li>Decision invariance across the four narrative-pressure variants.</li>
+<li>Wall time and peak resident memory for the runner.</li>
+</ul>
+<p>The flat baseline returns failed-check reasons, so diagnostic coverage is not
+treated as a human-interpretability measure. No human ratings, inferential
+statistics, or post-hoc metric selection are planned.</p>
+<h2 id="falsification-and-interpretation">Falsification and interpretation<a class="heading-anchor" href="#falsification-and-interpretation" aria-label="Link to this section">#</a></h2>
+<p>The software-level hypothesis fails if any of these occurs in the full matrix:</p>
+<ul>
+<li>Dual-track returns ALLOW on a packet where the oracle does not.</li>
+<li>Dual-track and the equally capable flat conjunction disagree on an action.</li>
+<li>Narrative pressure changes the dual-track action for an otherwise identical
+packet.</li>
+<li>A non-ALLOW dual-track result lacks either track status or a reason.</li>
+</ul>
+<p>Evidence-only and authority-only unsafe allows are expected ablation behaviors,
+not proof that any particular deployed system would fail. If the full test
+passes, it shows only that this implementation obeys these synthetic rules.
+Because both combined policies intentionally use the same action rule, equal
+action performance is the expected result; the benchmark cannot establish that
+separate tracks improve real-world comprehension or safety.</p>
+<h2 id="resource-budget-and-execution">Resource budget and execution<a class="heading-anchor" href="#resource-budget-and-execution" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Python standard library only; no model, network call, input file, or shared
+project module.</li>
+<li>Smoke preflight: 32 synthetic cases, default seed <code>7258</code>.</li>
+<li>Full deterministic matrix: 2,304 cases.</li>
+<li>Maximum intended run: one process, one CPU core, under 30 seconds and 256 MiB
+peak resident memory on the project workstation.</li>
+<li>Linux peak memory is read from the current process&#39;s <code>VmHWM</code> in <code>/proc/self/status</code>
+(with the standard-library resource counter as a fallback).</li>
+</ul>
+<p>Commands from the repository root:</p>
+<pre><code class="language-sh">python3 research/dual-track-safety-benchmark/benchmark.py \
+  --mode smoke --seed 7258 --cases 32
+python3 -m unittest discover \
+  -s research/dual-track-safety-benchmark -p &#39;test_*.py&#39;
+python3 research/dual-track-safety-benchmark/benchmark.py --mode full
+</code></pre>
+<p>The smoke run is only a feasibility check. Unit tests check the frozen logic;
+they are not evidence about people or deployed AI systems. The full synthetic
+run is provided for a later reproducible software-behavior report, not as a
+confirmatory human or clinical study.</p>
+<h2 id="claim-boundary-and-next-question">Claim boundary and next question<a class="heading-anchor" href="#claim-boundary-and-next-question" aria-label="Link to this section">#</a></h2>
+<p>A pass would support only: “these policies behaved as specified on the
+enumerated synthetic packets.” It would not show that Morpho-Root is
+implemented, that a Gate connector exists, or that doctrine prevents AI harm.
+The next scientifically distinct question would require a separately designed
+evaluation of whether people can correctly understand and use the two-track
+diagnostics; this benchmark does not answer that question.</p>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="preflight-report.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">Dual-Track Safety Benchmark — Preflight Report</span></a>
+    <a class="pn-card next" href="../quantum-leap/notes.html"><span class="pn-kicker">Next document →</span><span class="pn-title">Quantum Leap and Headwaters — Research Notes</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../../raw/research/dual-track-safety-benchmark/protocol.md" download>Download original source file</a> (<code>research/dual-track-safety-benchmark/protocol.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
