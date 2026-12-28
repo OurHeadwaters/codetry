@@ -1,0 +1,14 @@
+packages:
+  - .
+
+# Only install npm packages published at least 24 hours ago (supply-chain protection).
+minimumReleaseAge: 1440
+
+autoInstallPeers: false
+
+onlyBuiltDependencies:
+  - esbuild
+
+overrides:
+  esbuild: "0.28.2"
+  js-yaml: "4.3.2"
