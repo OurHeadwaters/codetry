@@ -1,0 +1,507 @@
+[
+  {
+    "id": "default-close-the-socket",
+    "title": "Close the Socket (Nothing Remains Open)",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "audioPath": "default-songs/this-crossing-is-closed.mp3",
+    "audioName": "Close the Socket (Nothing Remains Open).mp3",
+    "inPlaylist": true,
+    "lyrics": "[Intro – spoken, close-mic'd over low sub-bass hum and tape hiss]\nCrossing log. Last entry of the night.\nUnmatched text stays unanswered.\nThis window closes before sleep.\n\n[Verse 1]\nPorch light off at a quarter to ten,\nPhone face-down in the hall again.\nI don't throw nothing back down the line —\nSending it back leaves a thread behind.\nKettle's warm and the water's clear,\nBare feet firm on the floorboards here.\nIf I can't point to a time and place,\nIt's internal weather — let the wave break.\n\n[Pre-Chorus]\nPhone in the hall.\nWater glass full.\nTwo rooms in my chest —\nOne for the world, one for my rest.\nWindow bounded, witness by my own voice:\nThis crossing is closed. That's my choice.\n\n[Chorus]\nClose the socket, cut the line,\nNothing crosses my borderline.\nNo return, no reply,\nNot tonight, not tonight.\nThis crossing's closed, I'm calling it done —\nNothing remains open under this moon.\nFeet on the ground, head on the pillow,\nGate stays shut while the whole world hollers.\n\n[Verse 2]\nNothing live from the public square\nGets a key or gets a chair up here.\nNames I keep off of every page,\nFloor plan stays off of every stage.\nIf I can't name it to a witness straight,\nIt's sleep debt talking or an empty plate.\nWalk the block when the sun is out,\nDo the dishes, turn the static down.\n\n[Pre-Chorus 2]\nPhone in the hall.\nWater glass full.\nTwo rooms in my chest —\nOne for the world, one for my rest.\nSpeak it out loud so the walls hear it too:\nThis crossing is closed. I am through.\n\n[Chorus]\nClose the socket, cut the line,\nNothing crosses my borderline.\nNo return, no reply,\nNot tonight, not tonight.\nThis crossing's closed, I'm calling it done —\nNothing remains open under this moon.\nFeet on the ground, head on the pillow,\nGate stays shut while the whole world hollers.\n\n[Bridge – half-time, kick drops out, choir swells back in]\nAnd if the floor won't feel like ground,\nStep outside and touch the ground.\nIf the dark feels hunted, stop the rite —\nCall someone standing in daylight.\nReal protection lets you rest,\nDoesn't turn sleep into a test.\nClose the door, kill the porch light, love —\nA real gate lets you sleep through it all.\n\n[Final Chorus – full choir, double claps]\nClose the socket, cut the line,\nNothing crosses my borderline.\nNo return, no reply,\nNot tonight, not tonight.\nThis crossing's closed, I'm calling it done —\nNothing remains open under this moon.\nFeet on the ground, head on the pillow,\nGate stays shut while the whole world hollers.\n\n[Outro – spoken, warm Rhodes fading, single door latch click]\nCrossing closed. States separated. Socket cold.\nWater by the bed. Feet on the floor.\nGate held — from the inside.\nGoodnight."
+  },
+  {
+    "id": "default-mermaid-engine-4",
+    "title": "Mermaid Engine (4)",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "audioPath": "default-songs/mermaid-engine.mp3",
+    "audioName": "Mermaid Engine (4).mp3",
+    "inPlaylist": true
+  },
+  {
+    "id": "default-call-it-welcome-11-soundbites",
+    "title": "Call it Welcome + 11 soundbites",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": true,
+    "audioPath": "default-songs/call-it-welcome-11-soundbites.mp3",
+    "audioName": "Call it Welcome + 11 soundbites (1).mp3"
+  },
+  {
+    "id": "default-compass-6-soundbites",
+    "title": "Compass + 6 soundbites",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": true,
+    "audioPath": "default-songs/compass-6-soundbites.mp3",
+    "audioName": "Compass + 6 soundbites.mp3"
+  },
+  {
+    "id": "default-zero-g-protocol",
+    "title": "Zero G Protocol",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/zero-g-protocol.mp4",
+    "videoName": "Zero G Protocol.mp4"
+  },
+  {
+    "id": "default-cavity-closed",
+    "title": "Cavity Closed",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/cavity-closed.mp4",
+    "videoName": "Cavity Closed.mp4"
+  },
+  {
+    "id": "default-almost-life",
+    "title": "Almost Life",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/almost-life.mp4",
+    "videoName": "Almost Life.mp4"
+  },
+  {
+    "id": "default-decentralize-everything",
+    "title": "Decentralize Everything",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/decentralize-everything.mp4",
+    "videoName": "Decentralize Everything.mp4"
+  },
+  {
+    "id": "default-federation",
+    "title": "Federation",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/federation.mp4",
+    "videoName": "Federation.mp4"
+  },
+  {
+    "id": "default-make-the-leap",
+    "title": "Make The Leap",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/make-the-leap.mp4",
+    "videoName": "Make The Leap.mp4"
+  },
+  {
+    "id": "default-disclosure",
+    "title": "Disclosure",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/disclosure.mp4",
+    "videoName": "Disclosure (1).mp4"
+  },
+  {
+    "id": "default-from-the-machine",
+    "title": "From The Machine",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/from-the-machine.mp4",
+    "videoName": "From The Machine.mp4"
+  },
+  {
+    "id": "default-queued-machine",
+    "title": "Queued Machine",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/queued-machine.mp4",
+    "videoName": "Queued Machine (1).mp4"
+  },
+  {
+    "id": "default-second-mouse",
+    "title": "Second Mouse",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/second-mouse.mp4",
+    "videoName": "Second Mouse.mp4"
+  },
+  {
+    "id": "default-soul-computer",
+    "title": "Soul Computer",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/soul-computer.mp4",
+    "videoName": "Soul Computer.mp4"
+  },
+  {
+    "id": "default-you-topia",
+    "title": "You-topia",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/you-topia.mp4",
+    "videoName": "You-topia.mp4"
+  },
+  {
+    "id": "default-codetry",
+    "title": "Codetry",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/codetry.mp4",
+    "videoName": "Codetry.mp4"
+  },
+  {
+    "id": "default-compass-remix",
+    "title": "Compass (remix)",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/compass-remix.mp4",
+    "videoName": "Compass (remix).mp4"
+  },
+  {
+    "id": "default-connection-not-command",
+    "title": "Connection not Command",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/connection-not-command.mp4",
+    "videoName": "Connection not Command.mp4"
+  },
+  {
+    "id": "default-don-t-lock-the-door",
+    "title": "Don't Lock the Door",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/don-t-lock-the-door.mp4",
+    "videoName": "Don’t Lock the Door.mp4"
+  },
+  {
+    "id": "default-earlier-self",
+    "title": "Earlier Self",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/earlier-self.mp4",
+    "videoName": "Earlier Self.mp4"
+  },
+  {
+    "id": "default-evolve-with-me",
+    "title": "Evolve With Me",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/evolve-with-me.mp4",
+    "videoName": "Evolve With Me.mp4"
+  },
+  {
+    "id": "default-flip-the-bracket",
+    "title": "Flip the Bracket",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/flip-the-bracket.mp4",
+    "videoName": "Flip the Bracket.mp4"
+  },
+  {
+    "id": "default-hold-both-sides",
+    "title": "Hold Both Sides",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/hold-both-sides.mp4",
+    "videoName": "Hold Both Sides.mp4"
+  },
+  {
+    "id": "default-ice-breaks",
+    "title": "Ice Breaks",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/ice-breaks.mp4",
+    "videoName": "Ice Breaks.mp4"
+  },
+  {
+    "id": "default-infinity-mirror",
+    "title": "Infinity Mirror",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/infinity-mirror.mp4",
+    "videoName": "Infinity Mirror.mp4"
+  },
+  {
+    "id": "default-just-old-enough",
+    "title": "Just Old Enough",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/just-old-enough.mp4",
+    "videoName": "Just Old Enough.mp4"
+  },
+  {
+    "id": "default-keep-the-map-beside-the-source",
+    "title": "Keep the Map Beside the Source",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/keep-the-map-beside-the-source.mp4",
+    "videoName": "Keep the Map Beside the Source.mp4"
+  },
+  {
+    "id": "default-keep-your-page",
+    "title": "Keep Your Page",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/keep-your-page.mp4",
+    "videoName": "Keep Your Page.mp4"
+  },
+  {
+    "id": "default-keys-change-keepers-stay",
+    "title": "Keys Change, Keepers Stay",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/keys-change-keepers-stay.mp4",
+    "videoName": "Keys Change, Keepers Stay.mp4"
+  },
+  {
+    "id": "default-kitt-says-no",
+    "title": "Kitt Says No",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/kitt-says-no.mp4",
+    "videoName": "Kitt Says No.mp4"
+  },
+  {
+    "id": "default-know-what-i-mean",
+    "title": "Know What I Mean",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/know-what-i-mean.mp4",
+    "videoName": "Know What I Mean (1).mp4"
+  },
+  {
+    "id": "default-leave-me-room",
+    "title": "Leave Me Room",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/leave-me-room.mp4",
+    "videoName": "Leave Me Room (1).mp4"
+  },
+  {
+    "id": "default-make-room-for-you",
+    "title": "Make Room for You",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/make-room-for-you.mp4",
+    "videoName": "Make Room for You.mp4"
+  },
+  {
+    "id": "default-more-than-a-wallet",
+    "title": "More Than a Wallet",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/more-than-a-wallet.mp4",
+    "videoName": "More Than a Wallet.mp4"
+  },
+  {
+    "id": "default-new-normal",
+    "title": "New Normal",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/new-normal.mp4",
+    "videoName": "New Normal.mp4"
+  },
+  {
+    "id": "default-power-stays-home",
+    "title": "Power Stays Home",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/power-stays-home.mp4",
+    "videoName": "Power Stays Home.mp4"
+  },
+  {
+    "id": "default-pressure-gathers",
+    "title": "Pressure Gathers",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/pressure-gathers.mp4",
+    "videoName": "Pressure Gathers (2).mp4"
+  },
+  {
+    "id": "default-primitives",
+    "title": "Primitives",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/primitives.mp4",
+    "videoName": "Primitives.mp4"
+  },
+  {
+    "id": "default-ready-for-review",
+    "title": "Ready For Review",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/ready-for-review.mp4",
+    "videoName": "Ready For Review.mp4"
+  },
+  {
+    "id": "default-seeing",
+    "title": "Seeing",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/seeing.mp4",
+    "videoName": "Seeing.mp4"
+  },
+  {
+    "id": "default-she-never-knew",
+    "title": "She Never Knew",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/she-never-knew.mp4",
+    "videoName": "She Never Knew.mp4"
+  },
+  {
+    "id": "default-small-signal-home",
+    "title": "Small Signal Home",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/small-signal-home.mp4",
+    "videoName": "Small Signal Home.mp4"
+  },
+  {
+    "id": "default-so-many-ideas",
+    "title": "So Many Ideas",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/so-many-ideas.mp4",
+    "videoName": "So Many Ideas (2).mp4"
+  },
+  {
+    "id": "default-stardust",
+    "title": "Stardust",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/stardust.mp4",
+    "videoName": "Stardust.mp4"
+  },
+  {
+    "id": "default-the-exit",
+    "title": "The Exit",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/the-exit.mp4",
+    "videoName": "The Exit.mp4"
+  },
+  {
+    "id": "default-the-semicolon-is-the-gate",
+    "title": "The Semicolon Is the Gate",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/the-semicolon-is-the-gate.mp4",
+    "videoName": "The Semicolon Is the Gate.mp4"
+  },
+  {
+    "id": "default-the-wall",
+    "title": "The Wall",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/the-wall.mp4",
+    "videoName": "The Wall.mp4"
+  },
+  {
+    "id": "default-two-stories-in-the-room",
+    "title": "Two Stories in the Room",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/two-stories-in-the-room.mp4",
+    "videoName": "Two Stories in the Room.mp4"
+  },
+  {
+    "id": "default-water-people",
+    "title": "Water People",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/water-people.mp4",
+    "videoName": "Water People (1).mp4"
+  },
+  {
+    "id": "default-wipeout",
+    "title": "Wipeout",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/wipeout.mp4",
+    "videoName": "Wipeout.mp4"
+  },
+  {
+    "id": "default-you-asked-nicely",
+    "title": "You Asked Nicely",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/you-asked-nicely.mp4",
+    "videoName": "You Asked Nicely.mp4"
+  },
+  {
+    "id": "default-you-topia-new",
+    "title": "You-topia (NEW)",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/you-topia-new.mp4",
+    "videoName": "You-topia.mp4"
+  },
+  {
+    "id": "default-accent-worth-keeping-x",
+    "title": "Accent Worth Keeping X",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/accent-worth-keeping-x.mp4",
+    "videoName": "Accent-Worth-Keeping-X.mp4"
+  },
+  {
+    "id": "default-mermaid-engine-biggest-fan",
+    "title": "Mermaid Engine (Biggest Fan)",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/mermaid-engine-biggest-fan.mp4",
+    "videoName": "mermaid-engine-biggest-fan.mp4"
+  },
+  {
+    "id": "default-witness",
+    "title": "Witness",
+    "album": "CODETRY",
+    "creator": "Bobbie Parr",
+    "inPlaylist": false,
+    "videoPath": "default-songs/witness.mp4",
+    "videoName": "witness-suno-mv-under-20mb (1).mp4"
+  }
+]
