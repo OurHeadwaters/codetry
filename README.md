@@ -68,7 +68,9 @@ DNS at your registrar (keeping your existing nameservers): point four `A` record
 ## Licenses
 
 - **Application source code:** MIT — Copyright (c) 2026 Bobbie Parr. See [`LICENSE`](LICENSE).
-- **Doctrine texts:** CC BY 4.0 — Copyright (c) 2026 Bobbie Parr, attribution **Bobbie Parr (Headwaters)**. Published as a separate downloadable archive on the project's GitHub Releases page (not required to run the mixer).
+- **Doctrine texts:** CC BY 4.0 — Copyright (c) 2026 Bobbie Parr, attribution **Bobbie Parr (Headwaters)**. Readable and searchable directly on the app site at **[codetry.ca/doctrine/](https://codetry.ca/doctrine/)** (linked from the app sidebar) and downloadable there as `codetry-doctrine-cc-by-4.0.zip` or individually as Markdown, in addition to the project's GitHub Releases page. The doctrine corpus is not required to run the mixer.
+  - Static reader pages live in `public/doctrine/` (`raw/` holds the unmodified source files, `codetry-doctrine-cc-by-4.0.zip` holds the release ZIP). To regenerate the HTML reader and search index after editing files in `public/doctrine/raw/`, run `node scripts/build-doctrine-site.mjs` (`marked` devDependency).
+  - The app Service Worker caches visited `/doctrine/` pages for offline reading (`NetworkFirst`) and excludes them from SPA `index.html` fallback so doctrine URLs never open the Mixer shell.
 - **Bundled songs and videos** in `public/default-songs/`: CC BY 4.0 — Copyright (c) 2026 Bobbie Parr, attribution **Bobbie Parr (Headwaters)**, except where a track's metadata states otherwise.
 - **Self-hosted fonts** (DM Mono, DM Sans, Instrument Serif): SIL Open Font License 1.1. Full license texts are shipped in [`public/font-licenses.txt`](public/font-licenses.txt).
 - **Third-party runtime libraries:** React, Wouter, Lucide, Tailwind CSS, `fflate`, Vite, Workbox/`vite-plugin-pwa` (MIT or compatible open-source licenses); `@ffmpeg/ffmpeg` (MIT) and `@ffmpeg/core` (GPL-2.0-or-later, FFmpeg contributors), which execute locally in the user's browser for media rendering.

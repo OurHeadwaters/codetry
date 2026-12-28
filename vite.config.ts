@@ -50,13 +50,26 @@ export default defineConfig({
         // runtime-cached as they play; ffmpeg-core (~32 MB wasm) is fetched and cached
         // only when the user actually runs a mix or export.
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest,txt,woff2}'],
-        globIgnores: ['**/ffmpeg-core-*'],
+        // Doctrine reader pages (~264 static files) and its ZIP are served on demand,
+        // never precached, so first-load install stays lightweight (~1 MB app shell).
+        globIgnores: ['**/ffmpeg-core-*', '**/doctrine/**'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/doctrine(?:\/|$)/],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         runtimeCaching: [
+          {
+            urlPattern: ({ url }) =>
+              url.origin === self.location.origin && /^\/doctrine(?:\/|$)/.test(url.pathname),
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'codetry-doctrine',
+              networkTimeoutSeconds: 5,
+              expiration: { maxEntries: 800, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
           {
             urlPattern: ({ url }) => url.pathname.includes('/default-songs/'),
             handler: 'CacheFirst',

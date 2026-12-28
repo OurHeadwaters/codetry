@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, Router as WouterRouter, useLocation } from 'wouter';
-import { Feather, HardDrive, Settings, ShieldCheck, Sparkles, Trash2, Upload, X } from 'lucide-react';
+import { BookOpen, Code, Feather, HardDrive, Settings, ShieldCheck, Sparkles, Trash2, Upload, X } from 'lucide-react';
 import { repository, type WorkspaceData } from './lib/repository';
 import { buildBackupPreview, validateBackup, validateBackupSize } from './lib/import-validation';
 import ContentStudio from './pages/content-studio';
@@ -318,6 +318,25 @@ function WorkspaceApp() {
             );
           })}
         </nav>
+        <div className="side-resources">
+          {/* Plain anchors (not wouter Links) so these open static pages / external repo full-page. */}
+          <a href="/doctrine/" className="side-resource-link" data-testid="link-doctrine-corpus">
+            <BookOpen size={15} />
+            <span>Doctrine corpus</span>
+            <span className="side-resource-tag">CC BY 4.0</span>
+          </a>
+          <a
+            href="https://github.com/OurHeadwaters/codetry"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="side-resource-link"
+            data-testid="link-source-code"
+          >
+            <Code size={15} />
+            <span>Source code</span>
+            <span className="side-resource-tag">MIT</span>
+          </a>
+        </div>
         <div className="side-note"><strong>Keep it local.</strong>Your tracks and mixes stay on this device.</div>
       </aside>
       <div className="main-area">

@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purpose-Bounded Reciprocal Gate Crossing — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Working implementation name: Private Signal v2">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Doctrine papers &amp; working notes</p>
+      <input class="sidebar-filter" type="search" placeholder="Filter this list…" aria-label="Filter document list" id="sidebar-filter">
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="the-720-watershed-restoration-protocol.html">720° Watershed Restoration Protocol</a>
+<a href="consciousness-research-onramp-map.html">A Source-First Research On-Ramp for Map, Compass, and Codetry</a>
+<a href="abduction-logic-of-the-leap.html">Abduction — The Logic of the Leap</a>
+<a href="compass-cards.html">Adding a Compass Doctrine Card</a>
+<a href="aquifer-consciousness.html">Aquifer Consciousness</a>
+<a href="aquifer-energy-source-evidence.html">Aquifer Energy Source — Evidence and Claim Ledger</a>
+<a href="aquifer-energy-source-implementation.html">Aquifer Energy Source — Operational Specification</a>
+<a href="aquifer-protection.html">Aquifer Protection Principles</a>
+<a href="aquifer-sovereignty.html">Aquifer Sovereignty</a>
+<a href="aquifer-tuner-field-guide.html">Aquifer Tuner Field Guide</a>
+<a href="bad-actors.html">Bad Actors</a>
+<a href="bias-as-legacy-code.html">Bias as Legacy Code</a>
+<a href="bitcoin-quantum-handoff-doctrine.html">Bitcoin Quantum Handoff — Pursuit Doctrine</a>
+<a href="black-hole-harbor.html">Black Hole Harbor</a>
+<a href="bright-side-aquifer-guide-boundary.html">Bright Side Care Guide — Aquifer Boundary</a>
+<a href="buzz-channels.html">BUZZ Channels — Categorization Scheme and Ephemeral TTL Convention</a>
+<a href="codetry-etymology.html">Codetry — Etymology and Founding Record</a>
+<a href="codetry-superposition-briefing.html">Codetry — Full Briefing for External Collaborators</a>
+<a href="codetry-instruments-and-algorithms.html">Codetry — instruments and algorithms</a>
+<a href="codetry-zk-xrpl.html">Codetry — Social Physics, ZK Layer, and XRPL Anchoring</a>
+<a href="codetry-halo-building.html">Codetry as a Halo-Building Engine</a>
+<a href="codetry-evidence-register.html">Codetry Evidence Register</a>
+<a href="codetry-mediation-privacy-validation.html">Codetry Mediation Cavity privacy validation</a>
+<a href="codetry-naming.html">Codetry Naming</a>
+<a href="codetry-quantum-glossary.html">Codetry Quantum Glossary — Canonical Doctrine</a>
+<a href="codetry-root-atlas-design-spec.html">Codetry Root Atlas — Portable Design Specification</a>
+<a href="codetry-root-atlas-source-packet.html">Codetry Root Atlas — Starter Source Packet</a>
+<a href="codetry-content-frameworks.html">Codetry v2 — Content Frameworks</a>
+<a href="coherent-growth-architecture.html">Coherent Growth Architecture</a>
+<a href="community-well-guidelines-v1.html">Community Well Guidelines — Version 1.0.0</a>
+<a href="compass-map-raw-ingredients.html">Compass + Map + Raw Ingredients</a>
+<a href="compass-grounding-threat-model.html">Compass Guide — Grounding Threat Model</a>
+<a href="conditional-continuity-options.html">Conditional Continuity Options</a>
+<a href="conditional-continuity-options-conformance.html">Conditional-option conformance scenarios</a>
+<a href="consciousness-continuity-compiler.html">Consciousness Continuity Compiler — Canonical Doctrine</a>
+<a href="consciousness-theory-doctrine-register.html">Consciousness Frameworks — Doctrine Comparison Register</a>
+<a href="consent-without-state-violence.html">Consent. Without State Violence.</a>
+<a href="conservation-across-the-lid.html">Conservation Across The Lid</a>
+<a href="content-frameworks-one-pager.html">Content Frameworks — Your Community&#39;s Own Knowledge, In Your Own Words</a>
+<a href="context-first-discovery-design.html">Context-First Discovery Layer</a>
+<a href="continuity-jujitsu.html">Continuity Jujitsu — Breaking the Echo Without Becoming the Force</a>
+<a href="copies-and-crossings.html">Copies and Crossings — Canonical Doctrine</a>
+<a href="cosmological-isomorphisms.html">Cosmological Isomorphisms</a>
+<a href="cpu-light-fep-active-sensing-study.html">CPU-Light FEP-Inspired Active-Sensing Study</a>
+<a href="cryptographic-non-aggregation-spec.html">Cryptographic Non-Aggregation — Implementation Spec</a>
+<a href="cryptographic-non-aggregation.html">Cryptographic Non-Aggregation — Technical Architecture</a>
+<a href="doctrine-card-redundancy-map.html">Doctrine Card Redundancy Map</a>
+<a href="doctrine-card-template.html">Doctrine Card Template</a>
+<a href="doctrine-reading-map.html">Doctrine Reading Map — The Gate, Eave Entry, and The Whap</a>
+<a href="duality-steering-invariants.html">Duality Steering Invariants</a>
+<a href="earned-complexity.html">Earned Complexity Principle</a>
+<a href="elevation.html">Elevation — The Five Primitives</a>
+<a href="ethical-use-of-behavioral-tools.html">Ethical Use of Behavioral Tools</a>
+<a href="the-expecting-different.html">Expecting Different + Raising Health-Sovereign Kids — Canonical Doctrine</a>
+<a href="family-education-cross-reference-map.html">Family / Education / Life-Stage Cross-Reference Map</a>
+<a href="family-capital-protocol.html">Family Capital Protocol</a>
+<a href="flexing-capacity.html">Flexing Capacity</a>
+<a href="gate-compute-efficiency.html">Gate Compute Efficiency — Architectural Position</a>
+<a href="gate-resilience-degraded-mode.html">Gate Resilience — Graceful Degradation and Offline Behavior</a>
+<a href="gnostic-frame-headwaters-comparison.html">Gnostic Story Architecture and Headwaters</a>
+<a href="external-quantum-architecture-overview.html">Headwaters Quantum Architecture — External Overview</a>
+<a href="zone-domain-coupling.html">Headwaters Zone–Domain Coupling Map</a>
+<a href="hold-the-line-in-may.html">Hold the Line in May</a>
+<a href="household-seed-storage.html">Household Seed / Storage Model — Decision Doc</a>
+<a href="consciousness-theory-connections.html">How the Consciousness Theories Connect and Diverge</a>
+<a href="the-intelligence-paths.html">Intelligence Paths — Formats of Knowing in the Watershed</a>
+<a href="knowing-field-boundary-event-protocol.html">Knowing Field — Boundary Event Protocol</a>
+<a href="long-term-change-decoder.html">Long-Term Change Decoder</a>
+<a href="meaning-sovereignty.html">Meaning Sovereignty Contract</a>
+<a href="measurement-integrity-checklist.html">Measurement Integrity Checklist</a>
+<a href="membrane-ontology.html">Membrane Ontology — Canonical Doctrine</a>
+<a href="monroe-headwaters-analog.html">Monroe Framework — Headwaters Structural Analog</a>
+<a href="consciousness-neuroscience-claim-review.html">Neuroscience Claim Review: False Tagging, Prefrontal Cortex, and Psychopathy</a>
+<a href="non-stationarity-protocol.html">Non Stationarity Protocol</a>
+<a href="paradoxes-dual-state-design.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="paradoxes-plain-language.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="the-personal-coordinates.html">Personal Coordinates — Navigating Your Watershed Legacy</a>
+<a href="phone-as-untrusted-interim.html">Phone-as-Untrusted — Interim Doctrine</a>
+<a href="physics-gap-exploration.html">Physics Gap Exploration</a>
+<a href="principled-coherence-principle.html">Principled Coherence Principle (PCP)</a>
+<a href="purpose-bounded-reciprocal-gate-crossing.html" class="active" aria-current="page">Purpose-Bounded Reciprocal Gate Crossing</a>
+<a href="quantum-type-architecture.html">Quantum-Type Architecture</a>
+<a href="raising-lions-ai-stewardship.html">Raising Lions — AI Stewardship as a Developmental Problem</a>
+<a href="reaction-archetypes-zone-map.html">Reaction Archetypes — Zone Map Grok Briefing Doc</a>
+<a href="realitycore.html">RealityCore</a>
+<a href="realitycore-decoding-guide.html">RealityCore Decoding Guide</a>
+<a href="realitycore-uzumaki.html">RealityCore Uzumaki</a>
+<a href="resonant-field-operational-status.html">Resonant Field Simulation — Operational Status</a>
+<a href="resonant-field-simulation-brief.html">Resonant Field Simulation — Research Framing</a>
+<a href="the-seeding-and-replication.html">Seeding &amp; Replication — The Pollinator Doctrine</a>
+<a href="sovereign-ops-invariants.html">Sovereign Ops Invariants</a>
+<a href="spin-your-top.html">Spin Your Top</a>
+<a href="spinor-life-stage-diagram.html">Spinor Life-Stage Diagram</a>
+<a href="the-angel-network.html">The Angel Network</a>
+<a href="the-aquifer.html">The Aquifer — Canonical Substrate Doctrine</a>
+<a href="aquifer-energy-source.html">The Aquifer as Energy Source</a>
+<a href="the-arc-agent.html">The Arc Agent</a>
+<a href="the-budget-kit.html">The Budget Kit</a>
+<a href="camping-series-doctrine.html">The Camping Series — Canonical Doctrine</a>
+<a href="the-cascade-engine.html">The Cascade Engine</a>
+<a href="coherence-witness-role.html">The Coherence Witness — Formal Definition</a>
+<a href="the-cursive-string.html">The Cursive String</a>
+<a href="the-divergent-lesson.html">The Divergent Lesson</a>
+<a href="the-dual-rooted-hemp.html">The Dual-Rooted Hemp</a>
+<a href="the-ecosystem-care-loop.html">The Ecosystem Care Loop</a>
+<a href="the-extractive-machine.html">The Extractive Machine</a>
+<a href="fallacy-map.html">The Fallacy Map</a>
+<a href="freedom-cell-gate-crossing.html">The Freedom Cell Gate Crossing</a>
+<a href="the-freelance-homemaker-kit.html">The Freelance Homemaker Kit</a>
+<a href="the-gate.html">The Gate — Canonical Doctrine</a>
+<a href="the-gestalt-kit.html">The Gestalt Kit — Canonical Doctrine</a>
+<a href="the-grounding-map.html">The Grounding Map — Canonical Doctrine</a>
+<a href="the-grounding-principles.html">The Grounding Principles — Canonical Doctrine</a>
+<a href="the-gyroscope-activation.html">The Gyroscope Activation</a>
+<a href="the-hammer.html">The Hammer — Canonical Doctrine</a>
+<a href="the-hempcrete-rule.html">The Hempcrete Rule</a>
+<a href="the-invisible-halo.html">The Invisible Halo</a>
+<a href="the-kitchen-table-field.html">The Kitchen Table Field</a>
+<a href="the-learning-loop.html">The Learning Loop — Human Capital + Token Capital</a>
+<a href="machine-metaphor.html">The Machine Metaphor — Canonical Language</a>
+<a href="the-mermaid-engine.html">The Mermaid Engine</a>
+<a href="the-misfits-arc.html">The Misfit&#39;s Arc</a>
+<a href="the-pamphlet-doctrine.html">The Pamphlet Doctrine</a>
+<a href="the-principled-coherence-principle.html">The Principled Coherence Principle</a>
+<a href="the-provenance-anchor.html">The Provenance Anchor</a>
+<a href="the-pumpernickel-kit.html">The Pumpernickel Kit — Canonical Doctrine</a>
+<a href="the-raw-moon-codex.html">The Raw Moon Codex — Across the 7th Universe</a>
+<a href="the-regenerator.html">The Regenerator</a>
+<a href="the-right-brain-left-brain-kit.html">The Right Brain / Left Brain Kit</a>
+<a href="the-bubbler.html">The Sandman</a>
+<a href="sandman-function-stacking.html">The Sandman — Function Stacking and Two-Birds-One-Stone</a>
+<a href="sandman-gap-analysis.html">The Sandman — Gap Analysis and Maturity Map</a>
+<a href="the-sandman-stress-test.html">The Sandman Stress Test</a>
+<a href="the-shallows.html">The Shallows</a>
+<a href="shallows-sucker-synthesis.html">The Shallows — Sucker Synthesis</a>
+<a href="the-simulation.html">The Simulation</a>
+<a href="the-simulation-trajectory.html">The Simulation Trajectory</a>
+<a href="the-sleeper-cell.html">The Sleeper Cell</a>
+<a href="the-sons-and-daughters-of-thunder.html">The Sons and Daughters of Thunder</a>
+<a href="the-soul-computer.html">The Soul Computer</a>
+<a href="the-soul-kit.html">The Soul Kit</a>
+<a href="the-agitator.html">The Sucker Fish</a>
+<a href="the-sucker-fish.html">The Sucker Fish</a>
+<a href="the-translation-protocols.html">The Translation Protocols — The Pick Axe</a>
+<a href="underground-railroad-parallels.html">The Underground Railroad Parallels</a>
+<a href="the-watershed-bridge.html">The Watershed Bridge</a>
+<a href="the-weight-loss-kit.html">The Weight Loss Kit — Oneness Through Local Nourishment</a>
+<a href="the-westworld-wipe-kit.html">The Westworld Wipe Kit — Canonical Doctrine</a>
+<a href="the-tap.html">The Whap — Canonical Doctrine</a>
+<a href="the-whap.html">The Whap — Canonical Doctrine</a>
+<a href="the-widest-table.html">The Widest Table</a>
+<a href="tidal-leakage.html">Tidal Leakage</a>
+<a href="village-oscillator-protocol.html">Village Teaching Protocol — Dual Oscillator Family Doctrine</a>
+<a href="worn-path-river.html">Worn Path — River of Influence Geometry</a>
+<a href="yang-mills-gate-crossing.html">Yang–Mills Gate Crossing</a>
+<a href="zone3-trust-layer.html">Zone 3 Volunteer Trust Layer</a>
+<a href="zone5-rooms.html">Zone 5 — The Two Rooms</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../index.html#col-docs">Doctrine papers &amp; working notes</a>
+    </nav>
+    <header class="article-head">
+      <h1>Purpose-Bounded Reciprocal Gate Crossing</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~10 min read</span>
+        <span>·</span>
+        <code>docs/purpose-bounded-reciprocal-gate-crossing.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../raw/docs/purpose-bounded-reciprocal-gate-crossing.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#1-purpose">1. Purpose</a></li><li><a href="#2-why-it-is-shelved">2. Why it is shelved</a></li><li><a href="#3-governing-distinctions">3. Governing distinctions</a><ul><li><a href="#31-confidentiality-is-not-identity">3.1 Confidentiality is not identity</a></li><li><a href="#32-opening-is-not-acceptance">3.2 Opening is not acceptance</a></li><li><a href="#33-a-reply-is-a-new-sovereign-signal">3.3 A reply is a new sovereign signal</a></li><li><a href="#34-privacy-is-not-isolation">3.4 Privacy is not isolation</a></li></ul></li><li><a href="#4-proposed-private-signal-v2-protocol">4. Proposed Private Signal v2 protocol</a><ul><li><a href="#41-local-cryptography">4.1 Local cryptography</a></li><li><a href="#42-recipient-capability">4.2 Recipient capability</a></li><li><a href="#43-fingerprint-ceremony">4.3 Fingerprint ceremony</a></li><li><a href="#44-envelope">4.4 Envelope</a></li><li><a href="#45-reply-grant">4.5 Reply grant</a></li><li><a href="#46-replay-and-expiry">4.6 Replay and expiry</a></li><li><a href="#47-manual-transfer">4.7 Manual transfer</a></li></ul></li><li><a href="#5-local-ethos-review">5. Local Ethos review</a><ul><li><a href="#51-protocol-gate-versus-advisory-ethos">5.1 Protocol gate versus advisory Ethos</a></li><li><a href="#52-dark-matter-as-an-interpretive-aid">5.2 “Dark matter” as an interpretive aid</a></li><li><a href="#53-coercion-observations">5.3 Coercion observations</a></li></ul></li><li><a href="#6-threat-model">6. Threat model</a><ul><li><a href="#61-protected-assets">6.1 Protected assets</a></li><li><a href="#62-adversaries-and-failures">6.2 Adversaries and failures</a></li><li><a href="#63-required-mitigations">6.3 Required mitigations</a></li></ul></li><li><a href="#7-release-risks">7. Release risks</a></li><li><a href="#8-reactivation-gates">8. Reactivation gates</a><ul><li><a href="#81-technical">8.1 Technical</a></li><li><a href="#82-human-safety">8.2 Human safety</a></li><li><a href="#83-operations-and-governance">8.3 Operations and governance</a></li><li><a href="#84-deliberately-absent-from-the-first-future-pilot">8.4 Deliberately absent from the first future pilot</a></li></ul></li><li><a href="#9-released-product-boundary">9. Released product boundary</a></li><li><a href="#10-canonical-rule">10. Canonical rule</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><strong>Status:</strong> SHELVED DOCTRINE — NOT A RELEASED PRODUCT CAPABILITY<br><strong>Working implementation name:</strong> Private Signal v2<br><strong>Prepared:</strong> September 2026<br><strong>Product boundary:</strong> The released Codetry Signal Builder remains a one-way, person-authored communication aid. This doctrine must not be described as live until every reactivation gate in this document is independently cleared.</p>
+<h2 id="1-purpose">1. Purpose<a class="heading-anchor" href="#1-purpose" aria-label="Link to this section">#</a></h2>
+<p>Purpose-Bounded Reciprocal Gate Crossing describes how two parties could exchange recipient-confidential Codetry signals without surrendering authorship, meaning sovereignty, refusal, or control to a platform.</p>
+<p>The method is intended to preserve:</p>
+<ul>
+<li>the untouched source;</li>
+<li>the sender&#39;s chosen communicable proposal;</li>
+<li>the declared purpose and audience;</li>
+<li>unknown and unresolved material;</li>
+<li>recipient-controlled acceptance;</li>
+<li>a reply as a new sovereign signal;</li>
+<li>privacy without automatic isolation;</li>
+<li>refusal without punishment or loss of access.</li>
+</ul>
+<p>It is not a truth machine, identity oracle, spiritual authority, diagnosis system, trust score, or guarantee of safety.</p>
+<h2 id="2-why-it-is-shelved">2. Why it is shelved<a class="heading-anchor" href="#2-why-it-is-shelved" aria-label="Link to this section">#</a></h2>
+<p>Encryption can protect vulnerable communication, but it can also conceal coercion. A technically valid encrypted envelope does not establish that its sender is honest, safe, human, conscious, known to the recipient, or entitled to a response.</p>
+<p>The two-way capability was removed from the shipped Signal Builder because a broader release requires more than correct cryptography. It requires:</p>
+<ul>
+<li>independent review of the deployed browser application;</li>
+<li>a browser-safe local Ethos extraction;</li>
+<li>coercion and boundary-pressure observations that remain advisory;</li>
+<li>hardened content-security and dependency boundaries;</li>
+<li>key-loss and metadata guidance;</li>
+<li>controlled human pilots;</li>
+<li>incident and vulnerability-response procedures;</li>
+<li>evidence that users understand what encryption does and does not prove.</li>
+</ul>
+<p>Until those conditions are met, the safest release is the one-way Signal Builder that helps a person make connective tissue visible and leaves delivery under that person&#39;s control.</p>
+<h2 id="3-governing-distinctions">3. Governing distinctions<a class="heading-anchor" href="#3-governing-distinctions" aria-label="Link to this section">#</a></h2>
+<h3 id="31-confidentiality-is-not-identity">3.1 Confidentiality is not identity<a class="heading-anchor" href="#31-confidentiality-is-not-identity" aria-label="Link to this section">#</a></h3>
+<p>Encryption to a recipient capability can establish that:</p>
+<ul>
+<li>the envelope was constructed for that capability key;</li>
+<li>authenticated contents were not altered after encryption;</li>
+<li>a holder of the matching private key can open it.</li>
+</ul>
+<p>It does not establish:</p>
+<ul>
+<li>a sender&#39;s real-world identity;</li>
+<li>a recipient&#39;s real-world identity;</li>
+<li>consciousness, agency, or supernatural origin;</li>
+<li>honesty, truth, goodness, agreement, or shared meaning;</li>
+<li>safety of requested actions;</li>
+<li>legitimacy of claimed authority.</li>
+</ul>
+<p>Unknown origin must remain labelled <strong>unknown</strong> unless independently established.</p>
+<h3 id="32-opening-is-not-acceptance">3.2 Opening is not acceptance<a class="heading-anchor" href="#32-opening-is-not-acceptance" aria-label="Link to this section">#</a></h3>
+<p>Decryption means only that the recipient&#39;s browser opened the envelope. It does not imply:</p>
+<ul>
+<li>acceptance;</li>
+<li>agreement;</li>
+<li>consent to reply;</li>
+<li>consent to disclose;</li>
+<li>endorsement of an interpretation;</li>
+<li>a delivery or read receipt.</li>
+</ul>
+<p>Accept, decline, not yet, ask one bounded question, seek a chosen reviewer, and end the exchange must remain distinct decisions.</p>
+<h3 id="33-a-reply-is-a-new-sovereign-signal">3.3 A reply is a new sovereign signal<a class="heading-anchor" href="#33-a-reply-is-a-new-sovereign-signal" aria-label="Link to this section">#</a></h3>
+<p>A reply is never an automatic continuation. It requires:</p>
+<ul>
+<li>local acceptance of the received signal;</li>
+<li>a separately authored response;</li>
+<li>review of its exact content and destination;</li>
+<li>fresh consent;</li>
+<li>exact reply-policy compliance.</li>
+</ul>
+<p>Incoming material must never execute tools, invoke agents, trigger publication, or cause an autonomous response.</p>
+<h3 id="34-privacy-is-not-isolation">3.4 Privacy is not isolation<a class="heading-anchor" href="#34-privacy-is-not-isolation" aria-label="Link to this section">#</a></h3>
+<p>Private communication must not be designed to separate someone from support. The person must be able to pause, leave, or involve a human they choose.</p>
+<p>Reviewer access is a new Gate crossing. It requires its own content selection, purpose, audience, expiry, consent, and capability verification.</p>
+<h2 id="4-proposed-private-signal-v2-protocol">4. Proposed Private Signal v2 protocol<a class="heading-anchor" href="#4-proposed-private-signal-v2-protocol" aria-label="Link to this section">#</a></h2>
+<h3 id="41-local-cryptography">4.1 Local cryptography<a class="heading-anchor" href="#41-local-cryptography" aria-label="Link to this section">#</a></h3>
+<p>The shelved design used browser-native:</p>
+<ul>
+<li>P-256 ECDH for shared-secret agreement;</li>
+<li>HKDF-SHA-256 for context-bound key derivation;</li>
+<li>AES-256-GCM for authenticated encryption;</li>
+<li>SHA-256 canonical commitments and fingerprints;</li>
+<li>non-extractable private keys held in IndexedDB.</li>
+</ul>
+<p>No server may receive:</p>
+<ul>
+<li>plaintext;</li>
+<li>private keys;</li>
+<li>decrypted findings;</li>
+<li>reply grants;</li>
+<li>replay state;</li>
+<li>anonymous source material.</li>
+</ul>
+<p>There is no plaintext, server, or weaker-protocol fallback.</p>
+<h3 id="42-recipient-capability">4.2 Recipient capability<a class="heading-anchor" href="#42-recipient-capability" aria-label="Link to this section">#</a></h3>
+<p>A recipient-generated capability binds:</p>
+<ul>
+<li>protocol version;</li>
+<li>capability identifier;</li>
+<li>public encryption key;</li>
+<li>declared purpose;</li>
+<li>declared audience;</li>
+<li>capability expiry;</li>
+<li>maximum payload size;</li>
+<li>whether a reply is allowed;</li>
+<li>maximum replies;</li>
+<li>reply deadline;</li>
+<li>maximum reply size;</li>
+<li>canonical fingerprint.</li>
+</ul>
+<p>Every bound field participates in canonical fingerprinting and validation.</p>
+<h3 id="43-fingerprint-ceremony">4.3 Fingerprint ceremony<a class="heading-anchor" href="#43-fingerprint-ceremony" aria-label="Link to this section">#</a></h3>
+<p>The capability file is unsigned and can be substituted by an intermediary. Before encryption, the sender must compare the complete capability fingerprint through a separate trusted channel.</p>
+<p>Acceptable channels may include:</p>
+<ul>
+<li>an in-person comparison;</li>
+<li>a known voice or video call;</li>
+<li>a previously authenticated channel;</li>
+<li>a purpose-built verification ceremony with equivalent assurance.</li>
+</ul>
+<p>A matching fingerprint verifies the capability file selected for encryption. It still does not prove every claim made by either party.</p>
+<h3 id="44-envelope">4.4 Envelope<a class="heading-anchor" href="#44-envelope" aria-label="Link to this section">#</a></h3>
+<p>The encrypted envelope binds:</p>
+<ul>
+<li>protocol version;</li>
+<li>envelope identifier;</li>
+<li>capability identifier and fingerprint;</li>
+<li>sender&#39;s ephemeral public key;</li>
+<li>cryptographic nonce;</li>
+<li>purpose;</li>
+<li>audience;</li>
+<li>created time;</li>
+<li>expiry;</li>
+<li>payload size;</li>
+<li>authenticated commitment;</li>
+<li>encrypted proposal and uncertainty;</li>
+<li>exact reply grant, if permitted.</li>
+</ul>
+<p>Purpose, audience, version, expiry, size, and reply policy must match the verified capability exactly or fail closed.</p>
+<h3 id="45-reply-grant">4.5 Reply grant<a class="heading-anchor" href="#45-reply-grant" aria-label="Link to this section">#</a></h3>
+<p>When enabled, a reply grant permits exactly one bounded response and binds:</p>
+<ul>
+<li>the original signal commitment;</li>
+<li>one reply;</li>
+<li>exact byte limit;</li>
+<li>exact deadline;</li>
+<li>one-use reply public key.</li>
+</ul>
+<p>The sender retains the corresponding non-extractable private key locally. Successful reply opening consumes the sender&#39;s local reply record and key.</p>
+<h3 id="46-replay-and-expiry">4.6 Replay and expiry<a class="heading-anchor" href="#46-replay-and-expiry" aria-label="Link to this section">#</a></h3>
+<p>The local vault tracks opened envelope commitments and reply consumption. It rejects:</p>
+<ul>
+<li>duplicate envelopes;</li>
+<li>reused replies;</li>
+<li>replies bound to another signal;</li>
+<li>expired capabilities;</li>
+<li>expired envelopes;</li>
+<li>expired reply grants;</li>
+<li>widened reply limits;</li>
+<li>unsupported protocol versions.</li>
+</ul>
+<p>Only records proven expired may be removed automatically. Manual capability deletion is always available and may make future or unopened material unreadable.</p>
+<h3 id="47-manual-transfer">4.7 Manual transfer<a class="heading-anchor" href="#47-manual-transfer" aria-label="Link to this section">#</a></h3>
+<p>The shelved design performs no network sending. People manually transfer:</p>
+<ul>
+<li>recipient capability files;</li>
+<li>encrypted <code>.cst</code> envelopes;</li>
+<li>encrypted reply envelopes.</li>
+</ul>
+<p>The transfer channel may still expose metadata such as timing, participants, filenames, and approximate size. Private Signal cannot control another channel&#39;s retention or surveillance policy.</p>
+<h2 id="5-local-ethos-review">5. Local Ethos review<a class="heading-anchor" href="#5-local-ethos-review" aria-label="Link to this section">#</a></h2>
+<p>The existing server-backed Ethos Gate must not receive Private Signal plaintext. Its complete proposal path uses an API server, PostgreSQL, and an external model and may persist derived assessments.</p>
+<p>Any future integration requires a browser-safe, side-effect-free extraction with:</p>
+<ul>
+<li>no network capability;</li>
+<li>no server or database imports;</li>
+<li>no model calls;</li>
+<li>no logging or analytics;</li>
+<li>no persistence by default;</li>
+<li>no tool execution;</li>
+<li>immutable source preservation;</li>
+<li>deterministic, editable, dismissible findings.</li>
+</ul>
+<h3 id="51-protocol-gate-versus-advisory-ethos">5.1 Protocol gate versus advisory Ethos<a class="heading-anchor" href="#51-protocol-gate-versus-advisory-ethos" aria-label="Link to this section">#</a></h3>
+<p>These are separate layers.</p>
+<p>The <strong>Private Signal protocol gate</strong> may hard-block:</p>
+<ul>
+<li>invalid format or cryptography;</li>
+<li>unverified fingerprint;</li>
+<li>replay;</li>
+<li>expiry;</li>
+<li>purpose or audience mismatch;</li>
+<li>payload-limit violation;</li>
+<li>unauthorized reply;</li>
+<li>missing required consent;</li>
+<li>active content that cannot be rendered inert.</li>
+</ul>
+<p>The <strong>local Ethos review</strong> must not hard-block meaning or acceptance. It may only return:</p>
+<ul>
+<li>observations;</li>
+<li>questions;</li>
+<li>proposed interpretations;</li>
+<li>an explicit “review unavailable” state.</li>
+</ul>
+<p>Missing analysis must never be converted into a passed invariant.</p>
+<h3 id="52-dark-matter-as-an-interpretive-aid">5.2 “Dark matter” as an interpretive aid<a class="heading-anchor" href="#52-dark-matter-as-an-interpretive-aid" aria-label="Link to this section">#</a></h3>
+<p>“Dark matter” is metaphorical language for hidden relational influence, not literal cosmological detection or supernatural adjudication.</p>
+<p>Permitted categories:</p>
+<ul>
+<li>hidden assumption;</li>
+<li>missing context;</li>
+<li>unstated relationship;</li>
+<li>boundary pressure;</li>
+<li>alternative interpretation;</li>
+<li>unknown or unresolved material.</li>
+</ul>
+<p>Examples:</p>
+<ul>
+<li><strong>Observation:</strong> “The message includes a deadline but does not explain why it exists.”</li>
+<li><strong>Question:</strong> “Would accepting this request broaden the audience beyond the named capability audience?”</li>
+<li><strong>Proposed interpretation:</strong> “This could be read as making continued contact conditional on immediate agreement.”</li>
+<li><strong>Unknown:</strong> “The encrypted envelope does not establish its sender&#39;s identity.”</li>
+</ul>
+<p>Forbidden outputs include:</p>
+<ul>
+<li>“The sender is manipulating you.”</li>
+<li>“The sender is delusional.”</li>
+<li>“This message is evil.”</li>
+<li>“The sender has authority.”</li>
+<li>“This is objectively true.”</li>
+<li>“Encryption proves who sent it.”</li>
+</ul>
+<h3 id="53-coercion-observations">5.3 Coercion observations<a class="heading-anchor" href="#53-coercion-observations" aria-label="Link to this section">#</a></h3>
+<p>A future local review may surface, without diagnosing the sender:</p>
+<ul>
+<li>manufactured urgency;</li>
+<li>demands for secrecy or isolation;</li>
+<li>unquestionable authority claims;</li>
+<li>threats or penalties for refusal;</li>
+<li>purpose or audience expansion;</li>
+<li>embedded executable instructions;</li>
+<li>requests for credentials, money, custody, or surrendered decision-making;</li>
+<li>pressure to avoid a chosen reviewer;</li>
+<li>claims that encryption proves identity or truth.</li>
+</ul>
+<p>Lexical overlap is not semantic proof. A keeper-language match must be described as an observation, not an established contradiction.</p>
+<h2 id="6-threat-model">6. Threat model<a class="heading-anchor" href="#6-threat-model" aria-label="Link to this section">#</a></h2>
+<h3 id="61-protected-assets">6.1 Protected assets<a class="heading-anchor" href="#61-protected-assets" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>plaintext;</li>
+<li>recipient and reply private keys;</li>
+<li>capability fingerprint;</li>
+<li>keeper statements;</li>
+<li>local findings;</li>
+<li>recipient decisions;</li>
+<li>reviewer identity;</li>
+<li>reply authorization.</li>
+</ul>
+<h3 id="62-adversaries-and-failures">6.2 Adversaries and failures<a class="heading-anchor" href="#62-adversaries-and-failures" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>malicious or coercive sender;</li>
+<li>capability substitution;</li>
+<li>tampered or replayed envelope;</li>
+<li>compromised browser extension;</li>
+<li>cross-site scripting;</li>
+<li>modified deployment;</li>
+<li>accidental network request;</li>
+<li>logging, analytics, or crash-report leakage;</li>
+<li>stale or lost capability;</li>
+<li>key loss after clearing browser data;</li>
+<li>over-authoritative doctrine;</li>
+<li>substring false positives;</li>
+<li>reviewer scope expansion;</li>
+<li>rich content interpreted as active instructions.</li>
+</ul>
+<h3 id="63-required-mitigations">6.3 Required mitigations<a class="heading-anchor" href="#63-required-mitigations" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>strict Content Security Policy;</li>
+<li>no third-party scripts on the private surface;</li>
+<li>inert text rendering;</li>
+<li>dependency and supply-chain review;</li>
+<li>no plaintext in URLs, errors, logs, or telemetry;</li>
+<li>source-preservation tests;</li>
+<li>network and storage spies in tests;</li>
+<li>short expiry and small payload defaults;</li>
+<li>replies disabled by default;</li>
+<li>one reply maximum when enabled;</li>
+<li>clear key-loss and metadata warnings;</li>
+<li>security contact and incident process;</li>
+<li>independent deployed-build review.</li>
+</ul>
+<p>No central private-key recovery backdoor is permitted. Optional recovery, if ever built, must be person-controlled and encrypted before leaving the device.</p>
+<h2 id="7-release-risks">7. Release risks<a class="heading-anchor" href="#7-release-risks" aria-label="Link to this section">#</a></h2>
+<p>The major risks are:</p>
+<ol>
+<li>Encryption being mistaken for identity or truth.</li>
+<li>Privacy concealing coercion or abuse.</li>
+<li>Incoming instructions reaching tools or agents.</li>
+<li>Ethos observations acquiring false authority.</li>
+<li>Endpoint compromise despite correct cryptography.</li>
+<li>Permanent key loss.</li>
+<li>Metadata exposure through transfer channels.</li>
+<li>Reviewer access silently broadening the audience.</li>
+<li>Discovery, bulk delivery, or automation scaling abuse.</li>
+<li>Marketing claims exceeding evidence.</li>
+</ol>
+<p>Safety must not depend on keeping the protocol secret. Assume attackers can inspect the client, format, algorithms, validators, and error behavior.</p>
+<h2 id="8-reactivation-gates">8. Reactivation gates<a class="heading-anchor" href="#8-reactivation-gates" aria-label="Link to this section">#</a></h2>
+<p>Private reciprocal exchange must remain shelved until all of the following are complete:</p>
+<h3 id="81-technical">8.1 Technical<a class="heading-anchor" href="#81-technical" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Independent cryptographic review of the final protocol.</li>
+<li>Independent browser-security review of the deployed application.</li>
+<li>Browser-safe local Ethos package with an enforceable no-side-effects boundary.</li>
+<li>Strong CSP and no third-party execution on the private surface.</li>
+<li>Tests proving plaintext never reaches network, storage outside the local vault, logs, analytics, URLs, tools, or models.</li>
+<li>Tamper, substitution, replay, expiry, widened-policy, wrong-recipient, and key-loss tests.</li>
+<li>Accessibility and mobile-browser testing.</li>
+</ul>
+<h3 id="82-human-safety">8.2 Human safety<a class="heading-anchor" href="#82-human-safety" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Controlled invited pilot.</li>
+<li>Evidence that participants understand that encryption does not prove identity or truth.</li>
+<li>Coercion, secrecy, urgency, financial request, authority claim, and reviewer-avoidance scenarios reviewed with appropriate independent expertise.</li>
+<li>Refusal, not-yet, reviewer, and exit paths tested with users.</li>
+<li>No claim of diagnosis, crisis assessment, supernatural validation, or universal safety.</li>
+</ul>
+<h3 id="83-operations-and-governance">8.3 Operations and governance<a class="heading-anchor" href="#83-operations-and-governance" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Published threat model and protocol limits.</li>
+<li>Vulnerability-reporting channel.</li>
+<li>Incident-response and release-revocation procedure.</li>
+<li>Supported-browser and device assumptions.</li>
+<li>Key-loss and metadata documentation.</li>
+<li>Governance for protocol changes and compatibility.</li>
+<li>Product-owner approval for any transport, discovery, attachment, or automation feature.</li>
+</ul>
+<h3 id="84-deliberately-absent-from-the-first-future-pilot">8.4 Deliberately absent from the first future pilot<a class="heading-anchor" href="#84-deliberately-absent-from-the-first-future-pilot" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>public recipient directory;</li>
+<li>anonymous bulk delivery;</li>
+<li>automatic sending or replies;</li>
+<li>agent-to-agent execution;</li>
+<li>active HTML or attachments;</li>
+<li>background decryption;</li>
+<li>central key recovery;</li>
+<li>server-side plaintext analysis;</li>
+<li>sender trust or safety scores;</li>
+<li>engagement and virality features;</li>
+<li>silent protocol upgrades.</li>
+</ul>
+<h2 id="9-released-product-boundary">9. Released product boundary<a class="heading-anchor" href="#9-released-product-boundary" aria-label="Link to this section">#</a></h2>
+<p>The current releasable Codetry experience is the mobile-first Signal Builder:</p>
+<ul>
+<li>capture an idea in its native shape;</li>
+<li>preserve the untouched source;</li>
+<li>identify sequence, relationships, audience, purpose, privacy, and uncertainty;</li>
+<li>produce editable faithful, plain-language, X, and Nostr proposals;</li>
+<li>label every bridge as a proposal rather than truth;</li>
+<li>let the person correct or reject connective tissue;</li>
+<li>provide the first completed idea as an unconditional local download;</li>
+<li>require explicit destination approval before publication;</li>
+<li>invalidate approval after edits;</li>
+<li>allow refusal and exit without loss of the gift.</li>
+</ul>
+<p>This one-way communication aid does not include Private Signal, encrypted reciprocal exchange, unknown-source interpretation, or local Ethos adjudication.</p>
+<h2 id="10-canonical-rule">10. Canonical rule<a class="heading-anchor" href="#10-canonical-rule" aria-label="Link to this section">#</a></h2>
+<blockquote>
+<p>Make hidden connective tissue inspectable without making Codetry the authority over meaning. Protect private exchange without presenting privacy as safety. Preserve uncertainty, refusal, and human choice at every Gate.</p>
+</blockquote>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="principled-coherence-principle.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">Principled Coherence Principle (PCP)</span></a>
+    <a class="pn-card next" href="quantum-type-architecture.html"><span class="pn-kicker">Next document →</span><span class="pn-title">Quantum-Type Architecture</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../raw/docs/purpose-bounded-reciprocal-gate-crossing.md" download>Download original source file</a> (<code>docs/purpose-bounded-reciprocal-gate-crossing.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var input = document.getElementById('sidebar-filter');
+  if (!input) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sidebar-list a'));
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    links.forEach(function (a) {
+      a.style.display = !q || a.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>

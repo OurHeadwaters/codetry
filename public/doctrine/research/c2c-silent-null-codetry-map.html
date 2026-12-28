@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C2C, Silent-Null, and Codetry: a Boundary Map — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Research date: 2026-12-09">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Research &amp; boundary maps</p>
+      
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="c2c-silent-null-codetry-map.html" class="active" aria-current="page">C2C, Silent-Null, and Codetry: a Boundary Map</a>
+<a href="morpho-root-codetry-dual-track-map.html">Morpho-Root and Codetry — Close Mapping and Next Test</a>
+<a href="tychoscope-wave-energy-map.html">Research Map: Tychoscope, Photon Triads, Neural Waves, and Energy</a>
+<a href="tychoscope-doctrine-ai-safety-v2.html">Tychoscope Research Map — AI Safety and Doctrine Brief</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../index.html#col-research">Research &amp; boundary maps</a>
+    </nav>
+    <header class="article-head">
+      <h1>C2C, Silent-Null, and Codetry: a Boundary Map</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~8 min read</span>
+        <span>·</span>
+        <code>research/c2c-silent-null-codetry-map.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../raw/research/c2c-silent-null-codetry-map.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#bottom-line">Bottom line</a></li><li><a href="#what-the-sources-establishand-what-they-do-not">What the sources establish—and what they do not</a></li><li><a href="#where-this-fits-in-headwaters-and-codetry">Where this fits in Headwaters and Codetry</a></li><li><a href="#a-practical-bounded-handoff-pattern">A practical, bounded handoff pattern</a></li><li><a href="#research-questions-that-would-move-this-beyond-analogy">Research questions that would move this beyond analogy</a></li><li><a href="#sources-and-connected-doctrine">Sources and connected doctrine</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><strong>Research date:</strong> 2026-12-09<br><strong>Status:</strong> Source-backed mapping; not a C2C security evaluation.</p>
+<h2 id="bottom-line">Bottom line<a class="heading-anchor" href="#bottom-line" aria-label="Link to this section">#</a></h2>
+<p>Cache-to-Cache (C2C) is a real inter-model communication method: it projects and fuses one model&#39;s key-value (KV) cache with another model&#39;s cache, using a learned gate to select receiver layers. It removes the explicit text message between the two models. The primary paper evaluates task performance and latency, not prompt-injection resistance, provenance, human audit, or activation-level safety. Its own failure analysis shows that an inaccurate source model can mislead the receiver. That is evidence for a transfer-quality risk, not evidence of a hidden-injection attack. (<a class="ext-link" href="https://arxiv.org/abs/2510.03215" target="_blank" rel="noopener noreferrer">C2C paper, arXiv v2</a>; <a class="ext-link" href="https://github.com/thu-nics/C2C" target="_blank" rel="noopener noreferrer">official implementation</a>)</p>
+<p>The supplied post is therefore <strong>right about the missing intermediate transcript, but stronger than the evidence on the security consequences</strong>. “No text generated between models” does not mean “no audit is possible.” A system can record the source, versions, transformation, recipient, and transfer decision. Those records still cannot make a high-dimensional cache human-readable or prove what the receiver understood.</p>
+<p>The December 8, 2026 Zenodo paper <em>Silent-Null Failure and the Textual Uncanny Valley</em> raises a related concern about failures that remain latent until a triggering condition. It does not directly test C2C or establish “Silent-Null Failure” as an independently validated C2C threat class. The connection between the two is a <strong>research hypothesis</strong>, not an empirical result. (<a class="ext-link" href="https://doi.org/10.5281/zenodo.24961076" target="_blank" rel="noopener noreferrer">Zenodo record 24961076</a>)</p>
+<h2 id="what-the-sources-establishand-what-they-do-not">What the sources establish—and what they do not<a class="heading-anchor" href="#what-the-sources-establishand-what-they-do-not" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Evidence status</th>
+<th>Boundary</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C2C avoids an explicit intermediate text message.</td>
+<td><strong>Established as the method described in the paper.</strong> The source model&#39;s KV cache is projected and fused with the receiver&#39;s cache; a learned gate selects target layers.</td>
+<td>“Raw thoughts” is misleading shorthand. The cache is model state, and C2C transforms/fuses it. It is not evidence of conscious thought or telepathy.</td>
+</tr>
+<tr>
+<td>The C2C path is impossible to audit.</td>
+<td><strong>Not established.</strong> The paper does not evaluate an audit or provenance layer.</td>
+<td>Text-based semantic inspection is absent at that boundary; operational logging and cryptographic provenance remain possible. They do not reveal the cache&#39;s full meaning.</td>
+</tr>
+<tr>
+<td>A hidden prompt injection will execute immediately in the receiver.</td>
+<td><strong>Unresolved threat hypothesis.</strong> The C2C paper does not report a prompt-injection or adversarial cache-transfer evaluation. It does report cases where inaccurate sharer context leads the receiver to a wrong answer.</td>
+<td>A wrong answer from inaccurate context is not the same as demonstrated malicious instruction transfer. A controlled security evaluation is needed.</td>
+</tr>
+<tr>
+<td>A cache transfer is cryptographically unverifiable.</td>
+<td><strong>Overstated.</strong> A manifest can be signed and the exact payload and model/fuser artifacts can be hashed.</td>
+<td>Cryptography can bind a key and a byte sequence to a receipt; it cannot prove semantic truth, safety, authorization, or the receiver&#39;s interpretation.</td>
+</tr>
+<tr>
+<td>Morpho-Root must inspect latent topology before fusion.</td>
+<td><strong>Proposed research direction, not an existing capability.</strong> The current Morpho-Guard evidence describes generation-time checks over decoded prefixes, not inspection of C2C cache tensors.</td>
+<td>Do not claim activation-level verification until its object, limits, false-positive rate, false-negative rate, and independent test method are defined.</td>
+</tr>
+<tr>
+<td>C2C is Silent-Null Failure “at its extreme.”</td>
+<td><strong>Analogy/hypothesis only.</strong> The Silent-Null paper argues that some misalignment could remain unobservable until triggered; it does not evaluate C2C.</td>
+<td>A non-text transfer channel and a latent, untriggered failure are different phenomena. Their relationship remains open.</td>
+</tr>
+</tbody></table></div>
+<p>The C2C paper reports improved accuracy and latency on its chosen tasks and configurations. Those results support a performance claim in that scope; they are not a safety, privacy, auditability, or authority evaluation. The authors mention privacy-aware cache transmission as a future direction, not as a demonstrated privacy guarantee. The paper also documents a failure mode in which an inaccurate sharer misleads a stronger receiver, especially in some weak-sharer/strong-receiver pairings. (<a class="ext-link" href="https://arxiv.org/abs/2510.03215" target="_blank" rel="noopener noreferrer">C2C paper, Sections 4–5 and Appendix A.4.6</a>)</p>
+<p>The Silent-Null paper is a Zenodo item classified in its record as a thesis/dissertation. It starts from an author-reported keyboard-prediction example and develops a conceptual argument about latent, untriggered failures. Its Morpho-Guard figures are explicitly bounded to small, controlled samples, and the paper itself says those intervention counts are not false-refusal or attack-success rates; it also says general Logographic AI remains a theoretical paradigm rather than a completed system. These qualifications matter: the paper is a primary source for its own proposal, not independent validation of its broader claims. (<a class="ext-link" href="https://doi.org/10.5281/zenodo.24961076" target="_blank" rel="noopener noreferrer">Zenodo record and paper</a>)</p>
+<h2 id="where-this-fits-in-headwaters-and-codetry">Where this fits in Headwaters and Codetry<a class="heading-anchor" href="#where-this-fits-in-headwaters-and-codetry" aria-label="Link to this section">#</a></h2>
+<p>The existing Morpho-Root/Codetry map already assigns the systems distinct jobs: Morpho-Root is a proposed <strong>intra-node generation constraint</strong>; Codetry is the <strong>inter-node authority and handoff contract</strong>. A candidate that passes a structural rule is not thereby true or authorized, and Gate approval cannot certify a candidate&#39;s evidence. The existing map also states that the current Morpho-Guard run is a bounded decoded-prefix intervention, not native latent-state verification or a tested Morpho-Root/Codetry integration. (<a href="morpho-root-codetry-dual-track-map.html">Morpho-Root and Codetry research map</a>)</p>
+<p>For C2C, Codetry can govern whether a transfer is allowed, for which purpose, to which recipient, and under what current authority. It cannot inspect or certify the latent semantics merely by governing the boundary. Meaning Sovereignty&#39;s protocol fields—origin, custody, purpose, scope, decision, provenance, reversibility, contestability, and exit—remain the right cross-node contract. A signature or compatibility result is evidence about a bounded protocol event, not semantic authority. (<a href="../docs/meaning-sovereignty.html">Meaning Sovereignty Contract</a>)</p>
+<p>The Continuity Compiler is not a general AI-security scorecard. Its numbered levels apply to claims about continuity and personhood, not to C2C safety. Its useful transferable discipline is narrower: state what the record directly supports, preserve unresolved alternatives, and prohibit evidence from being promoted into a stronger claim. A C2C study should use an AI-security threat model and its own declared measures instead of borrowing the Continuity Compiler&#39;s levels. (<a href="../docs/consciousness-continuity-compiler.html">Continuity Compiler doctrine</a>)</p>
+<p>This also keeps C2C out of the consciousness-theory inventory. It is a model-to-model representation-transfer method, not a theory of phenomenal experience, conscious access, or shared minds. “Telepathy” can remain a metaphor for the missing text interface, not a scientific description.</p>
+<h2 id="a-practical-bounded-handoff-pattern">A practical, bounded handoff pattern<a class="heading-anchor" href="#a-practical-bounded-handoff-pattern" aria-label="Link to this section">#</a></h2>
+<p>If a future Codetry adapter ever accepts a C2C transfer, treat the cache as an opaque, derived carrier—not as the source record and not as a self-authenticating message.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Record or check</th>
+<th>What it establishes</th>
+<th>What it does not establish</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Provenance</strong></td>
+<td>Source/context references; sender and recipient; source- and receiver-model identifiers; model and fuser/checkpoint hashes; transformation/code version; timestamp; payload hash; signed transfer receipt.</td>
+<td>Which declared artifacts and versions participated, and whether the recorded bytes match the receipt.</td>
+<td>That the source is true, the fuser is safe, or the receiver understood the data as intended.</td>
+</tr>
+<tr>
+<td><strong>Authority</strong></td>
+<td>Requested purpose and scope; current authorizing decision; recipient; expiry/revocation; Gate result and reason.</td>
+<td>Whether this particular transfer is permitted under the stated local rules.</td>
+<td>Whether the transferred semantics are accurate or harmless.</td>
+</tr>
+<tr>
+<td><strong>Human review</strong></td>
+<td>A separate readable account of the source claims, citations, uncertainty, and intended task, clearly labeled as a lossy sidecar rather than a decoding of the cache.</td>
+<td>What a reviewer can inspect and contest using ordinary evidence.</td>
+<td>A faithful, complete translation of the cache&#39;s internal representation.</td>
+</tr>
+<tr>
+<td><strong>Receiver behavior</strong></td>
+<td>Model/fuser compatibility checks, refusal path, output logging, and downstream action checks.</td>
+<td>What the receiving system did under the recorded test conditions.</td>
+<td>A proof that every hidden representation or future behavior was inspected.</td>
+</tr>
+</tbody></table></div>
+<p>The receiving Gate should hold or refuse when the declared source, versions, purpose, scope, or current authority are missing or mismatched. A valid signature can support custody and integrity checks, but it must never be displayed as a “safe cache” certificate. If an application cannot provide a reviewable source account or define a way to contest and exit the transfer, the honest result is that the semantic handoff remains opaque—not that the system has solved opacity by signing it.</p>
+<h2 id="research-questions-that-would-move-this-beyond-analogy">Research questions that would move this beyond analogy<a class="heading-anchor" href="#research-questions-that-would-move-this-beyond-analogy" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><strong>Threat model:</strong> Which components may be untrusted—the source model, its prompt/context, the fuser, model weights, host, or recipient—and what outcome counts as a violation?</li>
+<li><strong>Transfer effect:</strong> Under matched tasks, does C2C cause the receiver to follow source instructions or claims that it would not follow from a properly scoped text handoff? What benign transfer errors occur?</li>
+<li><strong>Audit boundary:</strong> Which parts of the operation can be reconstructed from the signed sidecar, and which semantic claims remain unobservable to a human reviewer?</li>
+<li><strong>Gate behavior:</strong> Do missing provenance, changed fuser versions, expired permissions, scope mismatch, and explicit refusal reliably prevent transfer or downstream action?</li>
+<li><strong>Morpho-Root scope:</strong> Can a specified structural rule be enforced before or during a cache-fusion operation? If so, what exactly is checked, and how are false blocks and missed cases measured?</li>
+<li><strong>Silent-Null definition:</strong> What observable event would count as a Silent-Null failure in this setting, and what result would falsify the proposed connection?</li>
+</ol>
+<p>The existing synthetic dual-track benchmark is useful for exercising separate evidence and authority decisions, but it does not execute a C2C model or inspect real KV caches. Any future result should say so plainly. A first real interoperability test would need a frozen, versioned connector, a documented threat model, matched control conditions, independently reviewed outcomes, and separate reporting for transfer integrity, authorization, receiver behavior, and human interpretability.</p>
+<h2 id="sources-and-connected-doctrine">Sources and connected doctrine<a class="heading-anchor" href="#sources-and-connected-doctrine" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Tianyu Fu et al., <em>Cache-to-Cache: Direct Semantic Communication Between Large Language Models</em>, arXiv:2510.03215v2, 2026-03-02; accepted at ICLR 2026. <a class="ext-link" href="https://arxiv.org/abs/2510.03215" target="_blank" rel="noopener noreferrer">Paper</a> · <a class="ext-link" href="https://github.com/thu-nics/C2C" target="_blank" rel="noopener noreferrer">official code</a>.</li>
+<li>Saved source notes: C2C paper; its dedicated registry is <code class="doc-path-ref" title="Referenced path or route outside the CC BY 4.0 corpus: c2c-silent-null-sources.json">c2c-silent-null-sources.json</code>.</li>
+<li><em>Silent-Null Failure and the Textual Uncanny Valley: A Paradigm Reconstruction of the Superalignment Dilemma from the Perspective of Logographic AI</em>, Zenodo record 24961076, 2026-12-08. <a class="ext-link" href="https://doi.org/10.5281/zenodo.24961076" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+<li>Saved source note: Silent-Null paper.</li>
+<li>Liu, Shen and Zeng Jialiang, <em>From External Probes to Structural Pruning: Verification of Generation-Stage Blocking via Morpho-Root Relational Constraints</em>. <a class="ext-link" href="https://github.com/WindSeaAI/Morpho-Guard" target="_blank" rel="noopener noreferrer">Morpho-Guard repository</a> · <a class="ext-link" href="https://doi.org/10.5281/zenodo.24168146" target="_blank" rel="noopener noreferrer">Zenodo study record</a>.</li>
+<li>Liu, Shen, and Bobbie Parr, <em>Node-Level Pruning and Inter-Node Sovereignty</em>. <a class="ext-link" href="https://doi.org/10.5281/zenodo.24398528" target="_blank" rel="noopener noreferrer">Zenodo record 24398528</a>.</li>
+<li>Internal doctrine: <a href="../docs/meaning-sovereignty.html">Meaning Sovereignty</a>, <a href="../docs/consciousness-continuity-compiler.html">Continuity Compiler</a>, and <a href="../docs/codetry-evidence-register.html">Codetry Evidence Register</a>.</li>
+<li>Supplied secondary summary: <code>attached_assets/Pasted-China-built-telepathy-for-AI-Researchers-proved-that-tw_1796815539497.txt</code>. Its “telepathy” framing and security interpretation are not treated as primary evidence.</li>
+</ul>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="../deliverables/organizational-individuation-research-companion/STEWARD-SUMMARY.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">Steward Summary: Organizational Individuation</span></a>
+    <a class="pn-card next" href="morpho-root-codetry-dual-track-map.html"><span class="pn-kicker">Next document →</span><span class="pn-title">Morpho-Root and Codetry — Close Mapping and Next Test</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../raw/research/c2c-silent-null-codetry-map.md" download>Download original source file</a> (<code>research/c2c-silent-null-codetry-map.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

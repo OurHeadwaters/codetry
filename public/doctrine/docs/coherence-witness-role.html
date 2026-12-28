@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coherence Witness — Formal Definition — CODETRY Doctrine (CC BY 4.0)</title>
+<meta name="description" content="Written August 9, 2026. This document defines the coherence witness role in the watershed doctrine — what it is, why it is architecturally necessary, how it differs from keepers and practitioners, how it is…">
+<meta name="theme-color" content="#213b35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="/" title="Open the CODETRY mixer"><span class="mark"></span>CODETRY</a>
+    <a class="topbar-crumb" href="../index.html">Doctrine corpus</a>
+    <div class="topbar-actions">
+      <a class="btn btn-small btn-on-dark" href="../codetry-doctrine-cc-by-4.0.zip" download>Download full ZIP</a>
+      <a class="btn btn-small btn-on-dark" href="/">Open Mixer →</a>
+    </div>
+  </div>
+</header>
+<div class="reader-layout">
+  <aside class="reader-sidebar" aria-label="Collection navigation">
+    <div class="sidebar-card">
+      <div class="sidebar-kicker">Browse</div>
+      <div class="sidebar-links">
+        <a href="../index.html">← All 263 documents (index &amp; search)</a>
+        <a href="../codetry-doctrine-cc-by-4.0.zip" download>↓ Full corpus ZIP (1.12 MB)</a>
+        <a href="/">Open CODETRY Mixer →</a>
+      </div>
+    </div>
+    <div class="sidebar-card list-card">
+      <div class="sidebar-kicker">In this collection</div>
+      <p class="sidebar-title">Doctrine papers &amp; working notes</p>
+      <input class="sidebar-filter" type="search" placeholder="Filter this list…" aria-label="Filter document list" id="sidebar-filter">
+      <nav class="sidebar-list" id="sidebar-list">
+        <a href="the-720-watershed-restoration-protocol.html">720° Watershed Restoration Protocol</a>
+<a href="consciousness-research-onramp-map.html">A Source-First Research On-Ramp for Map, Compass, and Codetry</a>
+<a href="abduction-logic-of-the-leap.html">Abduction — The Logic of the Leap</a>
+<a href="compass-cards.html">Adding a Compass Doctrine Card</a>
+<a href="aquifer-consciousness.html">Aquifer Consciousness</a>
+<a href="aquifer-energy-source-evidence.html">Aquifer Energy Source — Evidence and Claim Ledger</a>
+<a href="aquifer-energy-source-implementation.html">Aquifer Energy Source — Operational Specification</a>
+<a href="aquifer-protection.html">Aquifer Protection Principles</a>
+<a href="aquifer-sovereignty.html">Aquifer Sovereignty</a>
+<a href="aquifer-tuner-field-guide.html">Aquifer Tuner Field Guide</a>
+<a href="bad-actors.html">Bad Actors</a>
+<a href="bias-as-legacy-code.html">Bias as Legacy Code</a>
+<a href="bitcoin-quantum-handoff-doctrine.html">Bitcoin Quantum Handoff — Pursuit Doctrine</a>
+<a href="black-hole-harbor.html">Black Hole Harbor</a>
+<a href="bright-side-aquifer-guide-boundary.html">Bright Side Care Guide — Aquifer Boundary</a>
+<a href="buzz-channels.html">BUZZ Channels — Categorization Scheme and Ephemeral TTL Convention</a>
+<a href="codetry-etymology.html">Codetry — Etymology and Founding Record</a>
+<a href="codetry-superposition-briefing.html">Codetry — Full Briefing for External Collaborators</a>
+<a href="codetry-instruments-and-algorithms.html">Codetry — instruments and algorithms</a>
+<a href="codetry-zk-xrpl.html">Codetry — Social Physics, ZK Layer, and XRPL Anchoring</a>
+<a href="codetry-halo-building.html">Codetry as a Halo-Building Engine</a>
+<a href="codetry-evidence-register.html">Codetry Evidence Register</a>
+<a href="codetry-mediation-privacy-validation.html">Codetry Mediation Cavity privacy validation</a>
+<a href="codetry-naming.html">Codetry Naming</a>
+<a href="codetry-quantum-glossary.html">Codetry Quantum Glossary — Canonical Doctrine</a>
+<a href="codetry-root-atlas-design-spec.html">Codetry Root Atlas — Portable Design Specification</a>
+<a href="codetry-root-atlas-source-packet.html">Codetry Root Atlas — Starter Source Packet</a>
+<a href="codetry-content-frameworks.html">Codetry v2 — Content Frameworks</a>
+<a href="coherent-growth-architecture.html">Coherent Growth Architecture</a>
+<a href="community-well-guidelines-v1.html">Community Well Guidelines — Version 1.0.0</a>
+<a href="compass-map-raw-ingredients.html">Compass + Map + Raw Ingredients</a>
+<a href="compass-grounding-threat-model.html">Compass Guide — Grounding Threat Model</a>
+<a href="conditional-continuity-options.html">Conditional Continuity Options</a>
+<a href="conditional-continuity-options-conformance.html">Conditional-option conformance scenarios</a>
+<a href="consciousness-continuity-compiler.html">Consciousness Continuity Compiler — Canonical Doctrine</a>
+<a href="consciousness-theory-doctrine-register.html">Consciousness Frameworks — Doctrine Comparison Register</a>
+<a href="consent-without-state-violence.html">Consent. Without State Violence.</a>
+<a href="conservation-across-the-lid.html">Conservation Across The Lid</a>
+<a href="content-frameworks-one-pager.html">Content Frameworks — Your Community&#39;s Own Knowledge, In Your Own Words</a>
+<a href="context-first-discovery-design.html">Context-First Discovery Layer</a>
+<a href="continuity-jujitsu.html">Continuity Jujitsu — Breaking the Echo Without Becoming the Force</a>
+<a href="copies-and-crossings.html">Copies and Crossings — Canonical Doctrine</a>
+<a href="cosmological-isomorphisms.html">Cosmological Isomorphisms</a>
+<a href="cpu-light-fep-active-sensing-study.html">CPU-Light FEP-Inspired Active-Sensing Study</a>
+<a href="cryptographic-non-aggregation-spec.html">Cryptographic Non-Aggregation — Implementation Spec</a>
+<a href="cryptographic-non-aggregation.html">Cryptographic Non-Aggregation — Technical Architecture</a>
+<a href="doctrine-card-redundancy-map.html">Doctrine Card Redundancy Map</a>
+<a href="doctrine-card-template.html">Doctrine Card Template</a>
+<a href="doctrine-reading-map.html">Doctrine Reading Map — The Gate, Eave Entry, and The Whap</a>
+<a href="duality-steering-invariants.html">Duality Steering Invariants</a>
+<a href="earned-complexity.html">Earned Complexity Principle</a>
+<a href="elevation.html">Elevation — The Five Primitives</a>
+<a href="ethical-use-of-behavioral-tools.html">Ethical Use of Behavioral Tools</a>
+<a href="the-expecting-different.html">Expecting Different + Raising Health-Sovereign Kids — Canonical Doctrine</a>
+<a href="family-education-cross-reference-map.html">Family / Education / Life-Stage Cross-Reference Map</a>
+<a href="family-capital-protocol.html">Family Capital Protocol</a>
+<a href="flexing-capacity.html">Flexing Capacity</a>
+<a href="gate-compute-efficiency.html">Gate Compute Efficiency — Architectural Position</a>
+<a href="gate-resilience-degraded-mode.html">Gate Resilience — Graceful Degradation and Offline Behavior</a>
+<a href="gnostic-frame-headwaters-comparison.html">Gnostic Story Architecture and Headwaters</a>
+<a href="external-quantum-architecture-overview.html">Headwaters Quantum Architecture — External Overview</a>
+<a href="zone-domain-coupling.html">Headwaters Zone–Domain Coupling Map</a>
+<a href="hold-the-line-in-may.html">Hold the Line in May</a>
+<a href="household-seed-storage.html">Household Seed / Storage Model — Decision Doc</a>
+<a href="consciousness-theory-connections.html">How the Consciousness Theories Connect and Diverge</a>
+<a href="the-intelligence-paths.html">Intelligence Paths — Formats of Knowing in the Watershed</a>
+<a href="knowing-field-boundary-event-protocol.html">Knowing Field — Boundary Event Protocol</a>
+<a href="long-term-change-decoder.html">Long-Term Change Decoder</a>
+<a href="meaning-sovereignty.html">Meaning Sovereignty Contract</a>
+<a href="measurement-integrity-checklist.html">Measurement Integrity Checklist</a>
+<a href="membrane-ontology.html">Membrane Ontology — Canonical Doctrine</a>
+<a href="monroe-headwaters-analog.html">Monroe Framework — Headwaters Structural Analog</a>
+<a href="consciousness-neuroscience-claim-review.html">Neuroscience Claim Review: False Tagging, Prefrontal Cortex, and Psychopathy</a>
+<a href="non-stationarity-protocol.html">Non Stationarity Protocol</a>
+<a href="paradoxes-dual-state-design.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="paradoxes-plain-language.html">Paradoxes — Hold Both, Redesign the Vessel</a>
+<a href="the-personal-coordinates.html">Personal Coordinates — Navigating Your Watershed Legacy</a>
+<a href="phone-as-untrusted-interim.html">Phone-as-Untrusted — Interim Doctrine</a>
+<a href="physics-gap-exploration.html">Physics Gap Exploration</a>
+<a href="principled-coherence-principle.html">Principled Coherence Principle (PCP)</a>
+<a href="purpose-bounded-reciprocal-gate-crossing.html">Purpose-Bounded Reciprocal Gate Crossing</a>
+<a href="quantum-type-architecture.html">Quantum-Type Architecture</a>
+<a href="raising-lions-ai-stewardship.html">Raising Lions — AI Stewardship as a Developmental Problem</a>
+<a href="reaction-archetypes-zone-map.html">Reaction Archetypes — Zone Map Grok Briefing Doc</a>
+<a href="realitycore.html">RealityCore</a>
+<a href="realitycore-decoding-guide.html">RealityCore Decoding Guide</a>
+<a href="realitycore-uzumaki.html">RealityCore Uzumaki</a>
+<a href="resonant-field-operational-status.html">Resonant Field Simulation — Operational Status</a>
+<a href="resonant-field-simulation-brief.html">Resonant Field Simulation — Research Framing</a>
+<a href="the-seeding-and-replication.html">Seeding &amp; Replication — The Pollinator Doctrine</a>
+<a href="sovereign-ops-invariants.html">Sovereign Ops Invariants</a>
+<a href="spin-your-top.html">Spin Your Top</a>
+<a href="spinor-life-stage-diagram.html">Spinor Life-Stage Diagram</a>
+<a href="the-angel-network.html">The Angel Network</a>
+<a href="the-aquifer.html">The Aquifer — Canonical Substrate Doctrine</a>
+<a href="aquifer-energy-source.html">The Aquifer as Energy Source</a>
+<a href="the-arc-agent.html">The Arc Agent</a>
+<a href="the-budget-kit.html">The Budget Kit</a>
+<a href="camping-series-doctrine.html">The Camping Series — Canonical Doctrine</a>
+<a href="the-cascade-engine.html">The Cascade Engine</a>
+<a href="coherence-witness-role.html" class="active" aria-current="page">The Coherence Witness — Formal Definition</a>
+<a href="the-cursive-string.html">The Cursive String</a>
+<a href="the-divergent-lesson.html">The Divergent Lesson</a>
+<a href="the-dual-rooted-hemp.html">The Dual-Rooted Hemp</a>
+<a href="the-ecosystem-care-loop.html">The Ecosystem Care Loop</a>
+<a href="the-extractive-machine.html">The Extractive Machine</a>
+<a href="fallacy-map.html">The Fallacy Map</a>
+<a href="freedom-cell-gate-crossing.html">The Freedom Cell Gate Crossing</a>
+<a href="the-freelance-homemaker-kit.html">The Freelance Homemaker Kit</a>
+<a href="the-gate.html">The Gate — Canonical Doctrine</a>
+<a href="the-gestalt-kit.html">The Gestalt Kit — Canonical Doctrine</a>
+<a href="the-grounding-map.html">The Grounding Map — Canonical Doctrine</a>
+<a href="the-grounding-principles.html">The Grounding Principles — Canonical Doctrine</a>
+<a href="the-gyroscope-activation.html">The Gyroscope Activation</a>
+<a href="the-hammer.html">The Hammer — Canonical Doctrine</a>
+<a href="the-hempcrete-rule.html">The Hempcrete Rule</a>
+<a href="the-invisible-halo.html">The Invisible Halo</a>
+<a href="the-kitchen-table-field.html">The Kitchen Table Field</a>
+<a href="the-learning-loop.html">The Learning Loop — Human Capital + Token Capital</a>
+<a href="machine-metaphor.html">The Machine Metaphor — Canonical Language</a>
+<a href="the-mermaid-engine.html">The Mermaid Engine</a>
+<a href="the-misfits-arc.html">The Misfit&#39;s Arc</a>
+<a href="the-pamphlet-doctrine.html">The Pamphlet Doctrine</a>
+<a href="the-principled-coherence-principle.html">The Principled Coherence Principle</a>
+<a href="the-provenance-anchor.html">The Provenance Anchor</a>
+<a href="the-pumpernickel-kit.html">The Pumpernickel Kit — Canonical Doctrine</a>
+<a href="the-raw-moon-codex.html">The Raw Moon Codex — Across the 7th Universe</a>
+<a href="the-regenerator.html">The Regenerator</a>
+<a href="the-right-brain-left-brain-kit.html">The Right Brain / Left Brain Kit</a>
+<a href="the-bubbler.html">The Sandman</a>
+<a href="sandman-function-stacking.html">The Sandman — Function Stacking and Two-Birds-One-Stone</a>
+<a href="sandman-gap-analysis.html">The Sandman — Gap Analysis and Maturity Map</a>
+<a href="the-sandman-stress-test.html">The Sandman Stress Test</a>
+<a href="the-shallows.html">The Shallows</a>
+<a href="shallows-sucker-synthesis.html">The Shallows — Sucker Synthesis</a>
+<a href="the-simulation.html">The Simulation</a>
+<a href="the-simulation-trajectory.html">The Simulation Trajectory</a>
+<a href="the-sleeper-cell.html">The Sleeper Cell</a>
+<a href="the-sons-and-daughters-of-thunder.html">The Sons and Daughters of Thunder</a>
+<a href="the-soul-computer.html">The Soul Computer</a>
+<a href="the-soul-kit.html">The Soul Kit</a>
+<a href="the-agitator.html">The Sucker Fish</a>
+<a href="the-sucker-fish.html">The Sucker Fish</a>
+<a href="the-translation-protocols.html">The Translation Protocols — The Pick Axe</a>
+<a href="underground-railroad-parallels.html">The Underground Railroad Parallels</a>
+<a href="the-watershed-bridge.html">The Watershed Bridge</a>
+<a href="the-weight-loss-kit.html">The Weight Loss Kit — Oneness Through Local Nourishment</a>
+<a href="the-westworld-wipe-kit.html">The Westworld Wipe Kit — Canonical Doctrine</a>
+<a href="the-tap.html">The Whap — Canonical Doctrine</a>
+<a href="the-whap.html">The Whap — Canonical Doctrine</a>
+<a href="the-widest-table.html">The Widest Table</a>
+<a href="tidal-leakage.html">Tidal Leakage</a>
+<a href="village-oscillator-protocol.html">Village Teaching Protocol — Dual Oscillator Family Doctrine</a>
+<a href="worn-path-river.html">Worn Path — River of Influence Geometry</a>
+<a href="yang-mills-gate-crossing.html">Yang–Mills Gate Crossing</a>
+<a href="zone3-trust-layer.html">Zone 3 Volunteer Trust Layer</a>
+<a href="zone5-rooms.html">Zone 5 — The Two Rooms</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="reader-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Doctrine corpus</a>
+      <span>›</span>
+      <a href="../index.html#col-docs">Doctrine papers &amp; working notes</a>
+    </nav>
+    <header class="article-head">
+      <h1>The Coherence Witness — Formal Definition</h1>
+      <div class="article-meta">
+        <span class="badge-cc">CC BY 4.0</span>
+        <span>© 2026 Bobbie Parr · <strong>Bobbie Parr (Headwaters)</strong></span>
+        <span>·</span>
+        <span>~14 min read</span>
+        <span>·</span>
+        <code>docs/coherence-witness-role.md</code>
+      </div>
+      <div class="article-actions">
+        <a class="btn btn-outline btn-small" href="../raw/docs/coherence-witness-role.md" download>↓ Markdown</a>
+        <a class="btn btn-outline btn-small" href="../PUBLIC-LICENSE-NOTICE.html">License &amp; provenance</a>
+        <a class="btn btn-outline btn-small" href="../index.html" rel="up">All documents</a>
+      </div>
+    </header>
+
+    <details class="toc" open><summary>On this page</summary><ul><li><a href="#why-this-role-had-to-be-named">Why This Role Had to Be Named</a></li><li><a href="#what-a-coherence-witness-is">What a Coherence Witness Is</a></li><li><a href="#how-a-coherence-witness-differs-from-a-keeper">How a Coherence Witness Differs from a Keeper</a></li><li><a href="#how-a-coherence-witness-differs-from-a-practitioner">How a Coherence Witness Differs from a Practitioner</a></li><li><a href="#the-specific-threat-they-hold">The Specific Threat They Hold</a></li><li><a href="#how-a-coherence-witness-is-designated">How a Coherence Witness Is Designated</a></li><li><a href="#the-advance-directive-section-designating-a-coherence-witness">The Advance Directive Section — Designating a Coherence Witness</a></li><li><a href="#what-a-coherence-witness-can-attest-to">What a Coherence Witness Can Attest To</a></li><li><a href="#how-attestation-is-weighted-in-the-architecture">How Attestation Is Weighted in the Architecture</a></li><li><a href="#heart-hands">Heart / Hands</a></li><li><a href="#cross-references">Cross-References</a></li></ul></details>
+
+    <article class="doc-body">
+      <p><em>Written August 9, 2026. This document defines the coherence witness role in the watershed doctrine — what it is, why it is architecturally necessary, how it differs from keepers and practitioners, how it is designated, what it can attest to, and how its attestation is weighted. It is an authoritative companion to <code>the-keepers-kit.md</code> (archive reference, not in public set) and <code>keepers-kit-v2-threat-model.md</code> (archive reference, not in public set).</em></p>
+<hr>
+<h2 id="why-this-role-had-to-be-named">Why This Role Had to Be Named<a class="heading-anchor" href="#why-this-role-had-to-be-named" aria-label="Link to this section">#</a></h2>
+<p>The keeper chain is the primary protective structure for a person&#39;s identity record — before death, after it, and against posthumous perversion. The v2 threat model named three specific attacks against that chain and gave each a technical response. Those responses are robust. They are also all <em>inside</em> the family system.</p>
+<p>That is the gap.</p>
+<p>Lineage insertion — the documented pattern in which an adversarial party gains structural control over a family system through relationship positioning, not through force — means the keeper chain itself can be compromised. Not because the keepers are untrustworthy, but because a sophisticated insertion changes who the keepers are, what they know, and what baseline they are working from. By the time the insertion is visible inside the family, it has already reshaped the reference points that would make it legible.</p>
+<p>The architecture needed a role that lives outside the insertion&#39;s reach.</p>
+<p>A coherence witness is not a second keeper. They are not a practitioner. They are not a family member or community figure drawn from the current configuration. They are the one person — or the small named set of people — who knew the person <em>before</em> the current arrangement existed, who has no stake in the current arrangement&#39;s outcome, and who can recognize a departure from the person&#39;s baseline without being captured by the same frame.</p>
+<p>They are the one who can say: <em>this is not her.</em> And be believed, because they were there when she was.</p>
+<hr>
+<h2 id="what-a-coherence-witness-is">What a Coherence Witness Is<a class="heading-anchor" href="#what-a-coherence-witness-is" aria-label="Link to this section">#</a></h2>
+<p>A coherence witness is a person who meets all four of the following conditions simultaneously:</p>
+<p><strong>1. Prior relationship — across time, not within the current configuration</strong></p>
+<p>The coherence witness knew the person before the family or keeper arrangement they are now being asked to assess. This is not a length-of-acquaintance requirement — it is a configuration requirement. The witness&#39;s knowledge of the person predates the current family structure and is therefore not filtered through it. They hold a baseline that the current configuration cannot rewrite, because it existed before the current configuration did.</p>
+<p><strong>2. No stake in the current arrangement</strong></p>
+<p>The coherence witness has no financial interest in the estate, no caregiving relationship with the person in the current configuration, no ongoing family or romantic entanglement with any party in the current arrangement, and no institutional affiliation that creates a structural dependency on the arrangement&#39;s continuation. The absence of stake is what makes the attestation credible. A witness who benefits from one outcome is not a coherence witness — they are a party.</p>
+<p><strong>3. Observability — they have enough recent contact to detect drift</strong></p>
+<p>Prior relationship alone is not sufficient. A coherence witness must have had enough ongoing or recent contact with the person to have a current sense of their patterns, language, characteristic responses, and decision-making style. The threshold is practical, not formal: enough contact that the witness would notice if something had changed. A childhood friend who last spoke to the person twenty years ago is a historical witness. A coherence witness can speak to who the person is <em>now</em> and flag when that is no longer recognizable.</p>
+<p><strong>4. Independence — they cannot be captured by the same insertion</strong></p>
+<p>An adversarial insertion that has captured the family system typically does so through proximity and time. The coherence witness was not proximate. They are structurally upstream of the insertion point — their relationship to the person predates and bypasses the mechanism that compromised the keeper chain. This independence is not a guarantee of correctness. It is a guarantee of position: the coherence witness is looking from outside the frame that has been installed.</p>
+<hr>
+<h2 id="how-a-coherence-witness-differs-from-a-keeper">How a Coherence Witness Differs from a Keeper<a class="heading-anchor" href="#how-a-coherence-witness-differs-from-a-keeper" aria-label="Link to this section">#</a></h2>
+<p>The keeper chain is inside the person&#39;s life. Keepers hold the record, govern access to the clone or digital identity, hold burn-key authority, and are named from the person&#39;s closest and most trusted matrilineal relationships. Their strength is intimacy and authority.</p>
+<p>The coherence witness is outside the person&#39;s <em>current</em> life. They hold no governance authority. They cannot activate, modify, or seal the clone. They cannot update the advance directive. Their function is specifically and exclusively attestion — speaking to whether what they observe is consistent with the person they know.</p>
+<p>The keeper is the guardian. The coherence witness is the independent signal.</p>
+<p>When the keeper chain is intact and uncompromised, the coherence witness role is dormant — present in the record, available if needed, not required for daily operation. When the keeper chain has been infiltrated or its members are operating from a compromised baseline, the coherence witness is the only party in the architecture whose signal cannot be manufactured by the same insertion.</p>
+<p><strong>Key distinctions:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Keeper</th>
+<th>Coherence Witness</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Position</td>
+<td>Inside the current family configuration</td>
+<td>Outside the current configuration</td>
+</tr>
+<tr>
+<td>Authority</td>
+<td>Governance — activates, seals, holds burn key</td>
+<td>Attestation only — no operational authority</td>
+</tr>
+<tr>
+<td>Relationship basis</td>
+<td>Current/recent closeness and trust</td>
+<td>Pre-configuration, time-anchored knowledge</td>
+</tr>
+<tr>
+<td>Stake in outcome</td>
+<td>Named, acknowledged, managed</td>
+<td>None — disqualifying if present</td>
+</tr>
+<tr>
+<td>Activation</td>
+<td>Always active (chain of custody)</td>
+<td>Dormant unless drift is identified</td>
+</tr>
+<tr>
+<td>Selection logic</td>
+<td>Matrilineal chain restriction</td>
+<td>Configuration independence requirement</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="how-a-coherence-witness-differs-from-a-practitioner">How a Coherence Witness Differs from a Practitioner<a class="heading-anchor" href="#how-a-coherence-witness-differs-from-a-practitioner" aria-label="Link to this section">#</a></h2>
+<p>A practitioner — clinician, therapist, care worker, formal professional — enters the person&#39;s life with expertise and a mandate. In many cases, the practitioner is brought in by the current arrangement and is therefore working with the current configuration&#39;s presented frame. A practitioner hired by the family after an insertion has taken hold will have no baseline for what the person was like before — their clinical picture begins at intake, which is already inside the compromise.</p>
+<p>The coherence witness&#39;s value is precisely what the practitioner typically lacks: longitudinal knowledge that predates the clinical relationship, with no institutional dependency on the current arrangement&#39;s structure.</p>
+<p>This is not a critique of practitioners. They hold important functions the coherence witness does not. A practitioner can observe, document, diagnose, and intervene within a care system. A coherence witness cannot intervene — they can only attest. But the practitioner&#39;s baseline begins with the current presentation. The coherence witness&#39;s baseline begins earlier. In an insertion scenario, that temporal advantage is everything.</p>
+<p><strong>Key distinctions:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Practitioner</th>
+<th>Coherence Witness</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Entry point</td>
+<td>Usually via current arrangement</td>
+<td>Pre-dates current arrangement</td>
+</tr>
+<tr>
+<td>Baseline</td>
+<td>Clinical intake — begins now</td>
+<td>Personal knowledge — begins before</td>
+</tr>
+<tr>
+<td>Frame</td>
+<td>Professional mandate within the system</td>
+<td>Independent, outside the system</td>
+</tr>
+<tr>
+<td>Dependency</td>
+<td>Often hired/engaged by the current arrangement</td>
+<td>None — disqualifying if present</td>
+</tr>
+<tr>
+<td>Function</td>
+<td>Observation, documentation, intervention</td>
+<td>Attestation of drift or consistency</td>
+</tr>
+<tr>
+<td>Institutional affiliation</td>
+<td>Yes, formal</td>
+<td>None relevant to the arrangement</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="the-specific-threat-they-hold">The Specific Threat They Hold<a class="heading-anchor" href="#the-specific-threat-they-hold" aria-label="Link to this section">#</a></h2>
+<p>The coherence witness role exists to close a specific architectural gap: the possibility that a lineage insertion or manipulation sophisticated enough to capture the keeper chain will also capture the practitioners and clinical record, leaving no uncaptured party who can speak to pre-insertion baseline.</p>
+<p>Without a coherence witness:</p>
+<ul>
+<li>The family can present a captured narrative as fact</li>
+<li>Practitioners working within that narrative have no prior reference point to challenge it</li>
+<li>The keeper chain&#39;s attestations are filtered through the insertion&#39;s frame</li>
+<li>No one in the documented record can say &quot;this is not who she was before this arrangement&quot; from a position outside the arrangement</li>
+</ul>
+<p>The coherence witness is that position. They do not need to be right. They need to be uncaptured. Their attestation enters the record as an independent signal — one that the insertion, by definition, could not have manufactured, because the relationship it rests on predates the insertion&#39;s reach.</p>
+<hr>
+<h2 id="how-a-coherence-witness-is-designated">How a Coherence Witness Is Designated<a class="heading-anchor" href="#how-a-coherence-witness-is-designated" aria-label="Link to this section">#</a></h2>
+<p>Designation happens through the advance directive, while the person has full capacity. The designation cannot be made after death, cannot be made by the keeper chain on the person&#39;s behalf, and cannot be made by a party to the current arrangement.</p>
+<p>The designation names:</p>
+<ul>
+<li><strong>Full name</strong> of the coherence witness</li>
+<li><strong>Nature and timeframe of the prior relationship</strong> — how the designator knows them and from when</li>
+<li><strong>Why they meet the independence condition</strong> — brief, specific statement of the absence of stake</li>
+<li><strong>Contact authority</strong> — what they are empowered to do: specifically, to be contacted by any party concerned about identity drift or insertion, to review the person&#39;s record (as designated), and to submit an attestation for the record</li>
+<li><strong>XRPL DID or equivalent cryptographic identity</strong> (if available) — anchors the designation against forgery</li>
+</ul>
+<p>The designation is anchored on the XRPL alongside the advance directive&#39;s other cryptographic records. This means:</p>
+<ol>
+<li>The coherence witness&#39;s identity is in the record before any attack occurs</li>
+<li>The timestamp proves the designation predates any incident</li>
+<li>No heir, executor, or institutional party can remove, modify, or substitute the designated witness</li>
+<li>A tampered designation produces a different hash — detectable</li>
+</ol>
+<p><strong>Multiple witnesses:</strong> The person may name more than one coherence witness. Where more than one is named, their attestations are independent — they do not confer with each other before submitting. Independent convergence strengthens the signal. Independent divergence is itself information.</p>
+<hr>
+<h2 id="the-advance-directive-section-designating-a-coherence-witness">The Advance Directive Section — Designating a Coherence Witness<a class="heading-anchor" href="#the-advance-directive-section-designating-a-coherence-witness" aria-label="Link to this section">#</a></h2>
+<p><em>This section provides the fill-in language for coherence witness designation. It supplements the v2 template sections (V-A through V-D) in the Keepers Kit advance directive.</em></p>
+<hr>
+<p><strong>V-E. Coherence Witness Designation</strong></p>
+<p><em>I designate the following person(s) as coherence witnesses for my identity record. They hold no governance authority over my clone, record, or digital identity. Their role is attestation only — to speak to whether what they observe is consistent with the person they have known over time.</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Full name</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Nature of relationship</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Relationship established (approx. year)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Configuration independence statement</td>
+<td><em>(brief: why they have no stake in the current arrangement)</em></td>
+</tr>
+<tr>
+<td>Contact authority</td>
+<td>Attestation only</td>
+</tr>
+<tr>
+<td>XRPL DID / cryptographic identity (if available)</td>
+<td>&nbsp;</td>
+</tr>
+</tbody></table></div>
+<p><em>Additional witnesses (use one row per person):</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Relationship since</th>
+<th>Independence statement</th>
+<th>XRPL DID</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody></table></div>
+<p><strong>Instructions for designated coherence witnesses:</strong></p>
+<p>If you are named here and someone contacts you with concern about this person&#39;s identity record — including concern about drift, insertion, or departure from her known baseline — you are authorized to:</p>
+<ol>
+<li>Review the materials presented to you</li>
+<li>Compare them to your independent knowledge of who this person is</li>
+<li>Submit a written attestation to the keeper chain and, if applicable, to the XRPL record under your cryptographic identity</li>
+</ol>
+<p>Your attestation is not binding. It is a signal. It enters the record. It cannot be manufactured by the current arrangement, because your knowledge predates it.</p>
+<p>You are not asked to investigate. You are asked to speak to what you know.</p>
+<p><em>Hash anchor:</em> SHA-256 of this section anchored at: ___________________ (XRPL transaction hash)</p>
+<hr>
+<h2 id="what-a-coherence-witness-can-attest-to">What a Coherence Witness Can Attest To<a class="heading-anchor" href="#what-a-coherence-witness-can-attest-to" aria-label="Link to this section">#</a></h2>
+<p>A coherence witness&#39;s attestation is bounded. They can speak to:</p>
+<p><strong>Within scope:</strong></p>
+<ul>
+<li>Whether the person&#39;s language, values, characteristic responses, and decision-making patterns are consistent with who the witness has known over time</li>
+<li>Whether a presented document, statement, or record sounds like the person or does not</li>
+<li>Whether the relational configuration the person is now in represents a departure from prior patterns</li>
+<li>Whether specific named individuals were part of the person&#39;s prior life and in what capacity</li>
+<li>Whether a current arrangement — familial, financial, caregiving — would have been consistent or inconsistent with positions the person held before the arrangement existed</li>
+</ul>
+<p><strong>Outside scope:</strong></p>
+<ul>
+<li>Clinical or diagnostic conclusions — the coherence witness is not a clinician</li>
+<li>Legal conclusions — the witness&#39;s attestation is not legal testimony (though it may be used in legal proceedings with appropriate framing)</li>
+<li>Operational decisions about the clone or digital record — that authority belongs to the keeper chain</li>
+<li>Assessment of parties they have not had independent contact with</li>
+</ul>
+<p>A coherence witness who has been in contact with the current arrangement&#39;s parties is not automatically disqualified — but any such contact must be disclosed in the attestation, and the attestation is weighted accordingly.</p>
+<hr>
+<h2 id="how-attestation-is-weighted-in-the-architecture">How Attestation Is Weighted in the Architecture<a class="heading-anchor" href="#how-attestation-is-weighted-in-the-architecture" aria-label="Link to this section">#</a></h2>
+<p>The coherence witness attestation is not a veto. It is a signal in the record.</p>
+<p><strong>When it is received:</strong></p>
+<ul>
+<li>The attestation is filed against the person&#39;s XRPL-anchored record</li>
+<li>It is timestamped and attributed to the named witness</li>
+<li>The keeper chain is notified</li>
+<li>The attestation is visible in the care handoff record and, if applicable, in the clone&#39;s governance record</li>
+</ul>
+<p><strong>How it is weighted:</strong></p>
+<ul>
+<li>A single coherence witness attestation flagging drift constitutes a <strong>yellow signal</strong>: it triggers a review process, not an automatic action. The keeper chain is responsible for determining what action, if any, to take.</li>
+<li>Two or more independent coherence witnesses converging on the same concern constitutes a <strong>red signal</strong>: the review is mandatory, and the care handoff record must note the concern. If the concern involves the keeper chain itself, a secondary process outside the keeper chain is required.</li>
+<li>A coherence witness attestation that is consistent — confirming that what they observe matches the person they know — constitutes a <strong>green signal</strong>: it is filed and available but does not trigger review. It becomes relevant evidence if a future challenge claims the record was manipulated.</li>
+</ul>
+<p><strong>What it cannot do:</strong></p>
+<ul>
+<li>Override a keeper chain decision</li>
+<li>Directly modify the clone&#39;s refusal parameters or operational scope</li>
+<li>Initiate a legal proceeding on its own</li>
+<li>Constitute consent or revocation on the person&#39;s behalf</li>
+</ul>
+<p>The coherence witness is a signal amplifier, not a governor. Their function is to give the architecture an uncaptured voice when every voice inside the arrangement may have already been shaped.</p>
+<hr>
+<h2 id="heart-hands">Heart / Hands<a class="heading-anchor" href="#heart-hands" aria-label="Link to this section">#</a></h2>
+<p><strong>Heart</strong></p>
+<p>Every relationship we have is inside some arrangement. Our friends know us through how we arrived in their lives. Our family knows us through the configuration we built together. Our practitioners know us from intake forward.</p>
+<p>The coherence witness is the person who knew you before you became the you in this particular arrangement. They remember who you were when the current configuration was not yet the frame. That memory is not better than what the people close to you hold — it is <em>different</em>, and the difference is what makes it valuable precisely when something inside the current configuration is wrong.</p>
+<p>Naming a coherence witness is an act of recognition: that the people who love you now may not be able to see drift that someone from before can still see clearly. It is not a statement about trust. It is a statement about position.</p>
+<p><strong>Hands</strong></p>
+<ol>
+<li>Name your coherence witness now, while you have full capacity. The designation has no value if it is made after drift has already compromised the keeper chain&#39;s baseline.</li>
+<li>Choose someone who knew you across time, not just someone you trust. The trust is necessary — the prior configuration is the requirement.</li>
+<li>Tell them they are named. Describe the role. Make sure they understand that they have no governance authority and will not be asked to make decisions — only to speak to what they know.</li>
+<li>Designate via the advance directive template (Section V-E above). Anchor the designation alongside the v2 refusal parameters and keeper chain (Sections V-A through V-D). The coherence witness designation and the keeper chain are part of the same protective instrument.</li>
+<li>Review the designation when your life configuration changes significantly — new household, new primary relationship, major shift in who is close to you. The coherence witness&#39;s independence condition must remain accurate.</li>
+</ol>
+<hr>
+<h2 id="cross-references">Cross-References<a class="heading-anchor" href="#cross-references" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>the-keepers-kit.md</code> (archive reference, not in public set) — foundational keeper chain doctrine; the standing declaration, Refused shelf, artifact witness, and adult/posthumous keeper transfer that this role supplements</li>
+<li><code>keepers-kit-v2-threat-model.md</code> (archive reference, not in public set) — the three named clone perversion threats (heir consent vulnerability, matrilineal keeper chain, context-switching exploit); the coherence witness role closes the gap none of the v2 responses addresses directly: keeper chain capture</li>
+<li><code>keepers-kit-v2-threat-model.md</code> (archive reference, not in public set) — the three named clone perversion threats (heir consent, matrilineal keeper chain, context-switching exploit); the coherence witness closes the gap none of those responses addresses: keeper chain capture by insertion</li>
+<li><code>clone-context-switching-exploit.md</code> (internal reference, not in public set) — session notes for the context-switching threat (Threat 3 in v2); the coherence witness role was identified in this session as a missing protection layer</li>
+</ul>
+<hr>
+<p><em>Written August 9, 2026. This role was identified in session as a critical gap in the watershed architecture — the keeper chain can be captured by family consensus, practitioners may enter after the compromise baseline is already in place, and no uncaptured voice existed in the formal record. The coherence witness closes that gap. This document is locked on first writing. Update only to add lived evidence or architectural development that changes the understanding — not to improve the prose.</em></p>
+
+    </article>
+
+    <nav class="prev-next" aria-label="More in the doctrine corpus">
+    <a class="pn-card prev" href="the-cascade-engine.html"><span class="pn-kicker">← Previous document</span><span class="pn-title">The Cascade Engine</span></a>
+    <a class="pn-card next" href="the-cursive-string.html"><span class="pn-kicker">Next document →</span><span class="pn-title">The Cursive String</span></a>
+  </nav>
+    <div class="license-footer">
+  <p><strong>License &amp; attribution (CC BY 4.0):</strong> This text is part of the Codetry / Headwaters doctrine corpus, licensed under the <a href="../LICENSE.html">Creative Commons Attribution 4.0 International License</a>.</p>
+  <p>Copyright <code>(c) 2026</code> Bobbie Parr · Credit: <strong>Bobbie Parr (Headwaters)</strong>. If you share or adapt this text, credit <em>Bobbie Parr (Headwaters)</em>, link to the CC BY 4.0 license, and indicate if changes were made. Full terms: <a href="../PUBLIC-LICENSE-NOTICE.html">Public License Notice &amp; Provenance</a>.</p>
+  <p><a href="../raw/docs/coherence-witness-role.md" download>Download original source file</a> (<code>docs/coherence-witness-role.md</code>)</p>
+</div>
+  </main>
+</div>
+<footer class="page-footer">
+  <div class="wrap">
+    <span>Doctrine prose © 2026 Bobbie Parr · CC BY 4.0 · Credit: <strong>Bobbie Parr (Headwaters)</strong></span>
+    <span>
+      <a href="../PUBLIC-LICENSE-NOTICE.html">License notice &amp; provenance</a> ·
+      <a href="../LICENSE.html">CC BY 4.0 license</a> ·
+      <a href="https://github.com/OurHeadwaters/codetry" target="_blank" rel="noopener noreferrer">Source code (MIT) ↗</a> ·
+      <a href="https://codetry.ca">codetry.ca</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var input = document.getElementById('sidebar-filter');
+  if (!input) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sidebar-list a'));
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    links.forEach(function (a) {
+      a.style.display = !q || a.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>
